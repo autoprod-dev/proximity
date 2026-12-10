@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0a0716">
-  <meta name="px-version" content="9.1.1">
+  <meta name="px-version" content="9.2">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Proximity flags only research-backed 90%+ picks and highlights the predicted winner in gold. Probability, not certainty. General information only, not betting advice.">
+  <meta name="description" content="Proximity shows today's tennis, NBA and UFC/MMA matches, flags research-backed 90%+ picks in gold and suggests a daily If it were me multi. Probability, not certainty. General information only, not betting advice.">
   <title>Proximity</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -831,6 +831,24 @@
       .flag-toggle button[aria-pressed="true"] { box-shadow: none; }
       .gold-pick { box-shadow: var(--shadow); }
     }
+
+    /* v9.2 today board + If it were me */
+    .today-sec { margin: 14px 0 6px; }
+    .today-h { display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 15px; margin: 0 0 8px; padding-left: 8px; border-left: 3px solid var(--sc, #8b5cf6); }
+    .today-h .today-n { margin-left: auto; font-size: 12px; color: var(--faint); font-weight: 700; }
+    .no-today { padding: 12px 14px; border-radius: 14px; background: rgba(16, 12, 36, .6); border: 1px dashed rgba(255,255,255,.18); font-weight: 750; color: var(--muted); }
+    .itwm { margin: 16px 0; padding: 16px; border-radius: 20px; background: linear-gradient(160deg, rgba(139,92,246,.22), rgba(16,12,36,.94) 60%); border: 1px solid rgba(167,139,250,.45); box-shadow: var(--shadow); }
+    .itwm h2 { margin: 2px 0 10px; font-size: 18px; }
+    .itwm-k { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--faint); }
+    .itwm-sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 8px; }
+    .itwm-p, .itwm-o { font-size: 22px; font-weight: 850; letter-spacing: -.02em; }
+    .itwm-p.hit { color: var(--good); }
+    .itwm-legs { margin: 8px 0; padding-left: 20px; }
+    .itwm-leg { margin: 0 0 10px; }
+    .itwm-leg .lg-top { display: flex; align-items: center; gap: 4px; }
+    .itwm-leg .lg-p { margin-left: auto; font-weight: 800; }
+    .itwm-leg.gold .lg-p { color: #fbbf24; }
+    .not-lad { color: #fca5a5; font-weight: 700; }
   </style>
 </head>
 <body>
@@ -884,7 +902,7 @@
           <h1>Proximity</h1>
         </div>
       </div>
-      <p class="sub">Flags only matches where research puts one side at 90% or more, and highlights that side in gold for Ladbrokes. Probability, not certainty.</p>
+      <p class="sub">Today's tennis, NBA and UFC/MMA matches (Sydney date) with Ladbrokes prices. Research-backed 90%+ picks glow gold. Probability, not certainty.</p>
       <div class="hero-stats" id="heroStats"></div>
     </header>
     <div class="notice">
@@ -913,7 +931,7 @@
             <li><strong>Political markets:</strong> example betting markets only, not a forecast of how people will vote.</li>
           </ul>
           Odds you type in are converted to an implied probability after the bookmaker's margin is removed. If the model and the market disagree by more than 5 percentage points, it flags “Line looks mispriced”. Example entries are labelled and are not real statistics. Real data is entered by hand.
-          <p><strong>90%+ picks</strong> (the default view) only flag a live match when the research-backed chance for one side is at least 90%. That figure starts from the bookmakers' no-vig price and moves only on cited evidence — injuries, weather, form, rest and the like. If a factor cannot be checked, it is marked unavailable and cannot raise confidence. Short-odds favourites pay little, so one upset wipes out several wins. These are estimates, not guarantees.</p>
+          <p><strong>Today</strong> (the default view) lists only today's matches, by Sydney date, for tennis (ATP and WTA), NBA and UFC/MMA. Other sports are hidden. The <strong>If it were me</strong> card is a suggested multi of at least three legs from today's matches, using Proximity's own chances; it is not a bet and nothing is placed.</p><p><strong>90%+ picks</strong> only flag a live match when the research-backed chance for one side is at least 90%. That figure starts from the bookmakers' no-vig price and moves only on cited evidence — injuries, weather, form, rest and the like. If a factor cannot be checked, it is marked unavailable and cannot raise confidence. Short-odds favourites pay little, so one upset wipes out several wins. These are estimates, not guarantees.</p>
         </div>
       </details>
       <div class="chips" id="chips" role="tablist" aria-label="Filter by sport"></div>
@@ -946,9 +964,9 @@
     <footer class="legal">
       Probability, not certainty. It can be wrong. General information only, not betting advice. Gamble responsibly. Gambling Help: 1800 858 858. <a href="https://www.gamblinghelponline.org.au/" target="_blank" rel="noopener noreferrer">gamblinghelponline.org.au</a>
       Hand-entered matchups are yours. Sample and demo matches are not shown.
-      Live AU odds come from The Odds API through a server-side job that refreshes every 12 hours. The API key is never stored in this page. Horse and greyhound racing have no live source in that feed. A research pass runs with that refresh, using public sources (Open-Meteo, ESPN, Fantasy Premier League) to adjust the no-vig market chance only when evidence is cited.
+      Live AU odds (Ladbrokes, with SportsBet as a second book) come from The Odds API through a server-side job that refreshes at 6am and 12pm Sydney. The API key is never stored in this page. Horse and greyhound racing have no live source in that feed. A research pass runs with that refresh, using public sources (Open-Meteo, ESPN, Fantasy Premier League) to adjust the no-vig market chance only when evidence is cited.
       The ledger, weekly fun budget, tracked calls and any stakes you enter stay in this browser only.
-      <span class="ver">Proximity v9.1.1 · Autoprod</span>
+      <span class="ver">Proximity v9.2 · Autoprod</span>
     </footer>
   </div>
   <script>
@@ -1769,7 +1787,7 @@
       $("sortNote").textContent = "";
       $("chips").innerHTML = "";
     } else if (!liveCache.ok) {
-      liveHtml = only90 ? "" : '<div class="empty">No live matches to show. Odds refresh at 6am and 6pm Sydney. Sample or demo matches are not used.</div>';
+      liveHtml = only90 ? "" : '<div class="empty">No live matches to show. Odds refresh at 6am and 12pm Sydney. Sample or demo matches are not used.</div>';
       $("sortNote").textContent = "";
       $("chips").innerHTML = "";
     } else {
@@ -1792,12 +1810,12 @@
           : "";
         liveHtml = liveRows.length
           ? liveRows.map(renderLiveCard).join("")
-          : '<div class="empty">No upcoming live matches right now. Odds refresh at 6am and 6pm Sydney.</div>';
+          : '<div class="empty">No upcoming live matches right now. Odds refresh at 6am and 12pm Sydney.</div>';
       }
     }
     const own = (!only90 && rows.length) ? '<div class="sec-title">Your matchups</div>' + rows.map(renderCard).join("") : "";
     $("matchupList").innerHTML = liveHtml + own;
-    $("multiWrap").innerHTML = only90 ? "" : renderMulti(all);
+    $("multiWrap").innerHTML = only90 ? renderItWereMe() : renderMulti(all);
     bindList();
     renderSpotlight();
     renderHero();
@@ -2612,32 +2630,39 @@
           if (!res.ok) { next(); return; }
           return res.json();
         }).then(function (data) {
-          if (data && data.ok) resolve(data);
-          else next();
+          if (data && data.ok) {
+            data.events = (data.events || []).filter(function (e) { return e && pxAllowedSport(e.sport_key); });
+            resolve(data);
+          } else next();
         }).catch(function () { next(); });
       }
       next();
     });
   }
+  /* v9.2: only tennis (ATP/WTA), NBA and UFC/MMA are shown anywhere. */
+  function pxAllowedSport(key) {
+    const k = String(key || "");
+    return k === "basketball_nba" || k === "mma_mixed_martial_arts" || k.indexOf("tennis_atp_") === 0 || k.indexOf("tennis_wta_") === 0;
+  }
   function renderLive(data) {
     const banner = $("liveBanner"), meta = $("liveMeta"), list = $("liveList"), chips = $("liveChips");
     banner.className = "live-banner";
-    banner.textContent = "Only upcoming matches with a " + liveBookTitle({ key: loadBookie() }) + " price are listed. Games that have already started or finished are hidden. Horse racing and greyhound racing have no live source in this feed. Tennis is currently out of season.";
+    banner.textContent = "Only upcoming matches with a " + liveBookTitle({ key: loadBookie() }) + " price are listed. Games that have already started or finished are hidden. Proximity covers tennis (ATP/WTA), NBA and UFC/MMA only." + ((liveCache && liveCache.tennis_keys && !liveCache.tennis_keys.length) ? " No ATP or WTA tournament is on the feed right now." : "");
     if (!data || !data.ok) {
       banner.className = "live-banner err";
       banner.textContent = "Live odds unavailable. No matches to show — sample data is not used.";
       meta.textContent = "";
       chips.innerHTML = "";
-      list.innerHTML = '<div class="empty">No live matches to show. Odds refresh at 6am and 6pm Sydney.</div>';
+      list.innerHTML = '<div class="empty">No live matches to show. Odds refresh at 6am and 12pm Sydney.</div>';
       return;
     }
     let rows = upcoming(data);
     if (liveFilter !== "all") rows = rows.filter(function (e) { return (e.sport_title || e.sport_key) === liveFilter; });
     const updated = data.updated ? fmtSydney(data.updated) : "—";
-    meta.textContent = "Odds updated " + updated + ". Refreshes every 12 hours. · " + rows.length + " upcoming · " + liveBookTitle({ key: loadBookie() });
+    meta.textContent = "Odds updated " + updated + ". Refreshes at 6am and 12pm Sydney. · " + rows.length + " upcoming · " + liveBookTitle({ key: loadBookie() });
     renderLiveChips("liveChips", upcoming(data), "live");
     if (!rows.length) {
-      list.innerHTML = '<div class="empty">No upcoming live matches right now. Odds refresh at 6am and 6pm Sydney.</div>';
+      list.innerHTML = '<div class="empty">No upcoming live matches right now. Odds refresh at 6am and 12pm Sydney.</div>';
       return;
     }
     list.innerHTML = rows.map(renderLiveCard).join("");
@@ -3676,8 +3701,158 @@
     useLiveOdds(b.getAttribute("data-use-live"));
   });
 
+
+  /* ===================== v9.2: Today board (Sydney date) and "If it were me" multi ===================== */
+  const PX_SPORT_GROUPS = [
+    { id: "tennis", label: "Tennis", sub: "ATP and WTA", none: "No tennis today", test: function (k) { return k.indexOf("tennis_atp_") === 0 || k.indexOf("tennis_wta_") === 0; } },
+    { id: "nba", label: "NBA", sub: "", none: "No NBA today", test: function (k) { return k === "basketball_nba"; } },
+    { id: "ufc", label: "UFC / MMA", sub: "", none: "No UFC today", test: function (k) { return k === "mma_mixed_martial_arts"; } }
+  ];
+  const PX_MULTI_TARGET = 0.40;
+  function sydDate(d) {
+    const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(d);
+    const g = function (t) { return (parts.filter(function (p) { return p.type === t; })[0] || {}).value; };
+    return g("year") + "-" + g("month") + "-" + g("day");
+  }
+  function pxPreviewDate() {
+    try {
+      const v = new URLSearchParams(location.search).get("date");
+      if (v && /^\d{4}-\d{2}-\d{2}$/.test(v)) return v;
+    } catch (e) {}
+    return null;
+  }
+  function pxTodayKey() { return pxPreviewDate() || sydDate(new Date()); }
+  function pxTodayLabel() {
+    const k = pxTodayKey();
+    const d = new Date(k + "T12:00:00+11:00");
+    return new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Sydney", weekday: "long", day: "numeric", month: "long" }).format(d);
+  }
+  function pxGroupFor(key) {
+    const k = String(key || "");
+    for (let i = 0; i < PX_SPORT_GROUPS.length; i++) if (PX_SPORT_GROUPS[i].test(k)) return PX_SPORT_GROUPS[i];
+    return null;
+  }
+  function pxTodayEvents() {
+    const day = pxTodayKey();
+    return upcoming(liveCache).filter(function (e) { return sydDate(new Date(e.commence_time)) === day; })
+      .sort(function (a, b) { return Date.parse(a.commence_time) - Date.parse(b.commence_time); });
+  }
+  function pxStartedToday(group) {
+    const day = pxTodayKey();
+    return ((liveCache && liveCache.events) || []).filter(function (e) {
+      return group.test(String(e.sport_key || "")) && e.commence_time && eventStarted(e.commence_time) && sydDate(new Date(e.commence_time)) === day;
+    }).length;
+  }
+  function pxNextFor(group) {
+    const day = pxTodayKey();
+    const later = upcoming(liveCache).filter(function (e) { return group.test(String(e.sport_key || "")) && sydDate(new Date(e.commence_time)) > day; })
+      .sort(function (a, b) { return Date.parse(a.commence_time) - Date.parse(b.commence_time); });
+    return later[0] || null;
+  }
+  function renderTodayBoard() {
+    let h = "<h2>Today · " + esc(pxTodayLabel()) + "</h2>";
+    if (pxPreviewDate()) h += '<p class="hint">Preview of a chosen date (Sydney). Remove ?date= from the address to see today.</p>';
+    if (!liveCache) return h + '<p class="hint">Loading today\'s matches…</p>';
+    if (!liveCache.ok) return h + '<p class="empty-90">Live odds unavailable</p><p class="hint">No matches to show. Sample or demo matches are not used.</p>';
+    const evs = pxTodayEvents();
+    const gold = evs.filter(function (e) { const r = researchById(e.id); return !!(r && r.flagged && r.p >= 0.9); });
+    h += '<p class="honest-note">Tennis (ATP/WTA), NBA and UFC/MMA only, by Sydney date. ' + evs.length + " match" + (evs.length === 1 ? "" : "es") + " still to start · " +
+      (gold.length ? gold.length + " research-backed 90%+ pick" + (gold.length === 1 ? "" : "s") + " in gold" : "no 90%+ picks today") +
+      " · " + esc(liveBookTitle({ key: loadBookie() })) + " prices · " + esc(oddsUpdatedStamp() || "") + ".</p>";
+    PX_SPORT_GROUPS.forEach(function (g) {
+      const rows = evs.filter(function (e) { return g.test(String(e.sport_key || "")); });
+      const look = sportLook(g.label);
+      h += '<section class="today-sec" data-sport="' + g.id + '"><div class="today-h" style="--sc:' + look.color + '"><span class="sp-ic" aria-hidden="true">' + look.icon + "</span> " + esc(g.label) +
+        (g.sub ? ' <span class="tiny">' + esc(g.sub) + "</span>" : "") + '<span class="today-n">' + rows.length + "</span></div>";
+      if (rows.length) {
+        h += rows.map(renderLiveCard).join("");
+      } else {
+        const started = pxStartedToday(g);
+        h += '<div class="no-today">' + esc(started ? g.none.replace("No ", "No more ") : g.none) + "</div>";
+        const nx = pxNextFor(g);
+        if (nx) h += '<p class="hint">Next on the feed: ' + esc(nx.away_team) + " vs " + esc(nx.home_team) + " · " + esc(fmtSydney(nx.commence_time)) + ".</p>";
+        else if (g.id === "tennis") h += '<p class="hint">No ATP or WTA tournament is on the odds feed right now.</p>';
+      }
+      h += "</section>";
+    });
+    return h;
+  }
+  /* One leg per match: the side with Proximity's higher chance (research-backed, else no-vig market). */
+  function pxLegFor(ev) {
+    const a = analyseEvent(ev);
+    if (!a || !a.fairP) return null;
+    const res = researchById(ev.id);
+    let name = null, p = null, src = "market";
+    if (res && res.winner && res.p != null && a.fairP[res.winner] != null) {
+      name = res.winner; p = res.p; src = res.delta ? "research" : "market";
+    } else {
+      Object.keys(a.fairP).forEach(function (n) {
+        if (/^draw$/i.test(n)) return;
+        if (p == null || a.fairP[n] > p) { p = a.fairP[n]; name = n; }
+      });
+    }
+    if (!name || p == null) return null;
+    let price = null, bookKey = null, bookTitle = null;
+    const order = ["ladbrokes_au"].concat(preferredBooks(ev).map(function (b) { return b.key; }));
+    for (let i = 0; i < order.length && price == null; i++) {
+      const b = (ev.bookmakers || []).filter(function (x) { return x.key === order[i]; })[0];
+      if (!b) continue;
+      (b.outcomes || []).forEach(function (o) { if (o.name === name && num(o.price) > 1) { price = num(o.price); bookKey = b.key; bookTitle = liveBookTitle(b); } });
+    }
+    if (price == null) return null;
+    return { ev: ev, name: name, p: p, src: src, price: price, bookKey: bookKey, bookTitle: bookTitle, group: pxGroupFor(ev.sport_key) };
+  }
+  function pxBuildMulti() {
+    if (!liveCache || !liveCache.ok) return { legs: [], reason: "nofeed" };
+    const legs = pxTodayEvents().map(pxLegFor).filter(Boolean);
+    const seen = {};
+    const uniq = [];
+    legs.sort(function (x, y) { return y.p - x.p; }).forEach(function (l) {
+      if (seen[l.name] || seen[l.ev.id]) return;
+      seen[l.name] = true; seen[l.ev.id] = true;
+      uniq.push(l);
+    });
+    if (uniq.length < 3) return { legs: uniq, reason: "few" };
+    // Highest combined chance with 3 legs = the 3 most likely legs (one per match).
+    const pick = uniq.slice(0, 3);
+    let p = 1, price = 1;
+    pick.forEach(function (l) { p *= l.p; price *= l.price; });
+    return { legs: pick, p: p, price: price, hit: p > PX_MULTI_TARGET, pool: uniq.length };
+  }
+  function renderItWereMe() {
+    const m = pxBuildMulti();
+    let h = '<section class="itwm" id="itWereMe"><div class="itwm-k">Suggestion only · not a bet</div><h2>If it were me</h2>';
+    if (m.reason === "nofeed") {
+      h += '<p class="hint">Live odds are unavailable, so there is no multi today.</p>';
+    } else if (m.reason === "few") {
+      h += '<p class="empty-90">No 3-leg multi today</p><p class="hint">Only ' + m.legs.length + " of today's tennis, NBA and UFC/MMA matches " + (m.legs.length === 1 ? "is" : "are") +
+        " still to start with a price, and this card needs at least 3 legs from 3 different matches. Nothing is invented to fill it.</p>";
+    } else {
+      h += '<div class="itwm-sum"><div><div class="tiny">Combined chance</div><div class="itwm-p' + (m.hit ? " hit" : "") + '" data-combined-p="' + m.p.toFixed(6) + '">' + fmtPct(m.p, 1) + "</div></div>" +
+        '<div><div class="tiny">Combined price</div><div class="itwm-o" data-combined-price="' + m.price.toFixed(4) + '">' + fmtOdds(m.price) + "</div></div>" +
+        '<div><div class="tiny">$20 returns</div><div class="itwm-o">' + fmtMoney(20 * m.price) + "</div></div></div>";
+      h += m.hit
+        ? '<p class="hint">Clears the 40% target. The three most likely legs from today\'s ' + m.pool + " priced matches.</p>"
+        : '<p class="hint"><strong>Below the 40% target.</strong> No honest 3-leg combo from today reaches 40%; this is the closest one (the three most likely legs from ' + m.pool + " priced matches).</p>";
+      h += '<ol class="itwm-legs">';
+      m.legs.forEach(function (l) {
+        const look = sportLook(l.group ? l.group.label : l.ev.sport_title);
+        const gold = l.p >= 0.9;
+        h += '<li class="itwm-leg' + (gold ? " gold" : "") + '" data-leg-p="' + l.p.toFixed(6) + '" data-leg-price="' + l.price + '">' +
+          '<div class="lg-top"><span class="sp-ic" aria-hidden="true">' + look.icon + '</span> <strong class="' + (gold ? "winner-gold" : "") + '">' + esc(l.name) + "</strong> to win" +
+          '<span class="lg-p">' + fmtPct(l.p, 1) + "</span></div>" +
+          '<div class="tiny">' + esc(l.ev.away_team) + " vs " + esc(l.ev.home_team) + " · " + esc(fmtSydney(l.ev.commence_time)) + "</div>" +
+          '<div class="tiny">' + (l.bookKey === "ladbrokes_au" ? "Ladbrokes " : '<span class="not-lad">' + esc(l.bookTitle) + " price (no Ladbrokes price in the feed)</span> ") + fmtOdds(l.price) +
+          " · chance: " + (l.src === "research" ? "research-adjusted" : "no-vig market") + "</div></li>";
+      });
+      h += "</ol>";
+      h += '<p class="tiny">Combined chance multiplies the leg chances, treating them as independent. Combined price multiplies the decimal odds. Prices are from The Odds API\'s AU feed (' + esc(oddsUpdatedStamp() || "time unknown") + "), so check the live price before doing anything.</p>";
+    }
+    h += '<p class="tiny">Proximity never places bets. Probability, not certainty. Gamble responsibly. Gambling Help: 1800 858 858.</p></section>';
+    return h;
+  }
   /* ===================== v9 redesign: looks, calls, spotlight, trophies ===================== */
-  const PX_VERSION = "9.1.1";
+  const PX_VERSION = "9.2";
 
   const RESEARCH_URLS = ["./research.json"];
   const ONLY90_KEY = "proximity-only90-v1";
@@ -3721,12 +3896,12 @@
   function flaggedPicks() {
     const list = (researchCache && researchCache.flagged) || [];
     return list.filter(function (r) {
-      return r && r.flagged && r.p >= 0.9 && r.commence_time && !eventStarted(r.commence_time);
+      return r && r.flagged && r.p >= 0.9 && r.commence_time && !eventStarted(r.commence_time) && pxAllowedSport(r.sport_key);
     });
   }
   function nearestCandidates() {
     const list = (researchCache && researchCache.candidates) || [];
-    return list.filter(function (r) { return r && r.commence_time && !eventStarted(r.commence_time); });
+    return list.filter(function (r) { return r && r.commence_time && !eventStarted(r.commence_time) && pxAllowedSport(r.sport_key); });
   }
   function honestNote() {
     const d = (researchCache && researchCache.disclaimer) ||
@@ -3794,15 +3969,20 @@
     const cands = nearestCandidates();
     const waiting = !researchCache && !liveCache;
     el.className = "near-box gold-board" + (flagged.length ? "" : " empty-near");
-    let h = '<div class="flag-toggle" id="flagToggle" role="tablist" aria-label="Show 90%+ picks or all upcoming matches">';
-    h += '<button type="button" data-only90="1" aria-pressed="' + (only90 ? "true" : "false") + '">90%+ picks</button>';
+    let h = '<div class="flag-toggle" id="flagToggle" role="tablist" aria-label="Show today or all upcoming matches">';
+    h += '<button type="button" data-only90="1" aria-pressed="' + (only90 ? "true" : "false") + '">Today</button>';
     h += '<button type="button" data-only90="0" aria-pressed="' + (!only90 ? "true" : "false") + '">All upcoming</button></div>';
+    if (only90) {
+      el.className = "near-box gold-board today-board";
+      el.innerHTML = h + renderTodayBoard();
+      return;
+    }
     h += "<h2>90%+ picks</h2>" + honestNote();
     if (waiting) {
       h += '<p class="hint">Loading research…</p>';
     } else if (!researchCache) {
       h += '<p class="empty-90">Research is not available just now.</p>';
-      h += '<p class="hint">Odds still refresh at 6am and 6pm Sydney. No invented figures are shown.</p>';
+      h += '<p class="hint">Odds still refresh at 6am and 12pm Sydney. No invented figures are shown.</p>';
     } else if (!flagged.length) {
       h += '<p class="empty-90">No 90%+ picks right now</p>';
       h += '<p class="hint">Nothing in the current book reaches a research-backed 90% chance. That is the honest result — estimates are not pushed over the line without cited evidence.</p>';
