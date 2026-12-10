@@ -1,13 +1,1121 @@
 {
   "ok": true,
-  "updated": "2026-11-28T20:10:40Z",
+  "updated": "2026-12-10T00:05:06Z",
   "events": {
+    "9cfc9baa9752f981c0113b26b79b944b": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Charlotte Hornets",
+      "away_team": "New York Knicks",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Charlotte Hornets": {
+          "books": {
+            "sportsbet": {
+              "price": 2.63,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.55,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.7092977449049322
+        },
+        "New York Knicks": {
+          "books": {
+            "sportsbet": {
+              "price": 1.51,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.52,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.5850355814139436
+        }
+      }
+    },
+    "08522dc3db2b639b91f104d6bfb17fc4": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Orlando Magic",
+      "away_team": "Chicago Bulls",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Chicago Bulls": {
+          "books": {
+            "sportsbet": {
+              "price": 3.6,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 3.5,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 3.719990529555678
+        },
+        "Orlando Magic": {
+          "books": {
+            "sportsbet": {
+              "price": 1.31,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.3,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.3676483388945306
+        }
+      }
+    },
+    "0127f11f2b5ec6f56a381eb4782930f2": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Detroit Pistons",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Detroit Pistons": {
+          "books": {
+            "sportsbet": {
+              "price": 2.56,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 2.6623376623376624
+        },
+        "Philadelphia 76ers": {
+          "books": {
+            "sportsbet": {
+              "price": 1.54,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 1.6015625
+        }
+      }
+    },
+    "97c753cd144d320869fe16855811442c": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Washington Wizards",
+      "away_team": "Indiana Pacers",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Indiana Pacers": {
+          "books": {
+            "sportsbet": {
+              "price": 1.53,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.52,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.5934015289372032
+        },
+        "Washington Wizards": {
+          "books": {
+            "sportsbet": {
+              "price": 2.59,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.55,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.6851995676368148
+        }
+      }
+    },
+    "b7805ab7469f9b223ebcc6617187b894": {
+      "commence_time": "2026-12-11T00:40:00Z",
+      "sport_title": "NBA",
+      "home_team": "Brooklyn Nets",
+      "away_team": "New Orleans Pelicans",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Brooklyn Nets": {
+          "books": {
+            "sportsbet": {
+              "price": 1.88,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.88,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.9641154731937227
+        },
+        "New Orleans Pelicans": {
+          "books": {
+            "sportsbet": {
+              "price": 1.96,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.94,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.0372201544358646
+        }
+      }
+    },
+    "8f37fc98874409376b3906a21cdd96fe": {
+      "commence_time": "2026-12-11T00:40:00Z",
+      "sport_title": "NBA",
+      "home_team": "Miami Heat",
+      "away_team": "Cleveland Cavaliers",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Cleveland Cavaliers": {
+          "books": {
+            "sportsbet": {
+              "price": 1.95,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 2.0317460317460316
+        },
+        "Miami Heat": {
+          "books": {
+            "sportsbet": {
+              "price": 1.89,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 1.9692307692307693
+        }
+      }
+    },
+    "947a00c94af0d88d060932f54c5feddc": {
+      "commence_time": "2026-12-11T01:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Portland Trail Blazers",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Dallas Mavericks": {
+          "books": {
+            "sportsbet": {
+              "price": 1.86,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 1.9393939393939394
+        },
+        "Portland Trail Blazers": {
+          "books": {
+            "sportsbet": {
+              "price": 1.98,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 2.064516129032258
+        }
+      }
+    },
+    "90fc937b955e4c01e41b871f73b867df": {
+      "commence_time": "2026-12-11T01:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Toronto Raptors",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Milwaukee Bucks": {
+          "books": {
+            "sportsbet": {
+              "price": 3.16,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 3.1,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 3.267971335839841
+        },
+        "Toronto Raptors": {
+          "books": {
+            "sportsbet": {
+              "price": 1.38,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.38,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.440922680193264
+        }
+      }
+    },
+    "88c22bc043ecfdd25c812ef826078964": {
+      "commence_time": "2026-12-11T02:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Phoenix Suns",
+      "away_team": "Oklahoma City Thunder",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Oklahoma City Thunder": {
+          "books": {
+            "sportsbet": {
+              "price": 1.66,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.64,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.7284794352155721
+        },
+        "Phoenix Suns": {
+          "books": {
+            "sportsbet": {
+              "price": 2.28,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.25,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.372722346930877
+        }
+      }
+    },
+    "34ff61dda661c447d568b9cfa765c26d": {
+      "commence_time": "2026-12-11T03:40:00Z",
+      "sport_title": "NBA",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Houston Rockets",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Houston Rockets": {
+          "books": {
+            "sportsbet": {
+              "price": 1.25,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.26,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.312049724537364
+        },
+        "Los Angeles Clippers": {
+          "books": {
+            "sportsbet": {
+              "price": 4.15,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 3.9,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 4.204617473970122
+        }
+      }
+    },
+    "dbacd94b21acb42d8ed42a76ed0f7a73": {
+      "commence_time": "2026-12-12T01:10:00Z",
+      "sport_title": "NBA",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Boston Celtics": {
+          "books": {
+            "sportsbet": {
+              "price": 2.24,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.2,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.325321888412017
+        },
+        "San Antonio Spurs": {
+          "books": {
+            "sportsbet": {
+              "price": 1.68,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.67,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.7545336787564765
+        }
+      }
+    },
+    "a749b8e396e6b32c84358e66a34266d9": {
+      "commence_time": "2026-12-12T05:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Juliet Ukah",
+      "away_team": "Benita van Rooij",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "2689887a46c7f3112bbd1a5abc34b973": {
+      "commence_time": "2026-12-12T05:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Dwight Joseph",
+      "away_team": "Raphael Uchegbu",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "2ec97c76610330b584459c0ae2a87b1f": {
+      "commence_time": "2026-12-12T22:15:00Z",
+      "sport_title": "MMA",
+      "home_team": "Roque Conceicao",
+      "away_team": "Nilson Rojas",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Nilson Rojas": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 2.65,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.766666666666666
+        },
+        "Roque Conceicao": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.5,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.5660377358490567
+        }
+      }
+    },
+    "e37dd907f456562bae2aedac2ca63470": {
+      "commence_time": "2026-12-12T22:45:00Z",
+      "sport_title": "MMA",
+      "home_team": "Angela Hill",
+      "away_team": "Shanelle Dyer",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Angela Hill": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 2.9,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 3.042253521126761
+        },
+        "Shanelle Dyer": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.42,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.4896551724137932
+        }
+      }
+    },
+    "6364e09c83206a0aba10818d109f83a0": {
+      "commence_time": "2026-12-12T23:15:00Z",
+      "sport_title": "MMA",
+      "home_team": "Malcolm Wellmaker",
+      "away_team": "John Yannis",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "John Yannis": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 2.2,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.317365269461078
+        },
+        "Malcolm Wellmaker": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.67,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.7590909090909093
+        }
+      }
+    },
+    "884c7fa27932aeb8562464d5f51207e7": {
+      "commence_time": "2026-12-12T23:45:00Z",
+      "sport_title": "MMA",
+      "home_team": "Jacqueline Cavalcanti",
+      "away_team": "Michelle Montague",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Jacqueline Cavalcanti": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 2.4,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.5286624203821653
+        },
+        "Michelle Montague": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.57,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.6541666666666666
+        }
+      }
+    },
+    "1d680e1503d77447b8ab5d8513fb0af1": {
+      "commence_time": "2026-12-13T00:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Chris Padilla",
+      "away_team": "Chase Hooper",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Chase Hooper": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 2.4,
+              "title": "Ladbrokes"
+            },
+            "sportsbet": {
+              "price": 2.55,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 2.60101575139042
+        },
+        "Chris Padilla": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.57,
+              "title": "Ladbrokes"
+            },
+            "sportsbet": {
+              "price": 1.52,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 1.6246034738456123
+        }
+      }
+    },
+    "06e286cfdb55fd3f115ba89b2a412e66": {
+      "commence_time": "2026-12-13T00:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Chris Gutierrez",
+      "away_team": "Cody Haddon",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Chris Gutierrez": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 3.6,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 3.7692307692307683
+        },
+        "Cody Haddon": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.3,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.361111111111111
+        }
+      }
+    },
+    "078207b68fc79de4be76268ba3a52de1": {
+      "commence_time": "2026-12-13T00:15:00Z",
+      "sport_title": "MMA",
+      "home_team": "Quentin Pasley",
+      "away_team": "Junior Tafa",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Junior Tafa": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 3.8,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 3.96875
+        },
+        "Quentin Pasley": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.28,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.3368421052631578
+        }
+      }
+    },
+    "e4f85d189e420fb09af770f664174f50": {
+      "commence_time": "2026-12-13T01:45:00Z",
+      "sport_title": "MMA",
+      "home_team": "Kyler Phillips",
+      "away_team": "Ethyn Ewing",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Ethyn Ewing": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.36,
+              "title": "Ladbrokes"
+            },
+            "sportsbet": {
+              "price": 1.36,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 1.4256658329439573
+        },
+        "Kyler Phillips": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 3.2,
+              "title": "Ladbrokes"
+            },
+            "sportsbet": {
+              "price": 3.19,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 3.349260670239555
+        }
+      }
+    },
+    "56f5df9c85bd6d84fd7a9063efc4e581": {
+      "commence_time": "2026-12-13T02:15:00Z",
+      "sport_title": "MMA",
+      "home_team": "Damian Pinas",
+      "away_team": "Christopher Ewert",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Christopher Ewert": {
+          "books": {
+            "sportsbet": {
+              "price": 7.0,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 6.6,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 7.148695054945056
+        },
+        "Damian Pinas": {
+          "books": {
+            "sportsbet": {
+              "price": 1.1,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.11,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.1626361351577772
+        }
+      }
+    },
+    "129725e255a593caf7bbcd3ef179eb0e": {
+      "commence_time": "2026-12-13T02:45:00Z",
+      "sport_title": "MMA",
+      "home_team": "King Green",
+      "away_team": "Jared Gordon",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Jared Gordon": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 2.9,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 3.042253521126761
+        },
+        "King Green": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.42,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.4896551724137932
+        }
+      }
+    },
+    "8b46f803bc4422591dadec99e4448a1a": {
+      "commence_time": "2026-12-13T03:15:00Z",
+      "sport_title": "MMA",
+      "home_team": "Brandon Moreno",
+      "away_team": "Charles Johnson",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Brandon Moreno": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 1.42,
+              "title": "Ladbrokes"
+            },
+            "sportsbet": {
+              "price": 1.41,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 1.485429970368727
+        },
+        "Charles Johnson": {
+          "books": {
+            "ladbrokes_au": {
+              "price": 2.9,
+              "title": "Ladbrokes"
+            },
+            "sportsbet": {
+              "price": 2.93,
+              "title": "SportsBet"
+            }
+          },
+          "fair_odds": 3.060029378162233
+        }
+      }
+    },
+    "579d237070d5d36330194867176cb694": {
+      "commence_time": "2026-12-13T03:45:00Z",
+      "sport_title": "MMA",
+      "home_team": "Sergey Pavlovich",
+      "away_team": "Alex Pereira",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Alex Pereira": {
+          "books": {
+            "sportsbet": {
+              "price": 2.52,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.5,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.6298701298701297
+        },
+        "Sergey Pavlovich": {
+          "books": {
+            "sportsbet": {
+              "price": 1.53,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.55,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.6135458167330676
+        }
+      }
+    },
+    "a76e5fe6c1ea7ed1398b624857d980fc": {
+      "commence_time": "2026-12-13T04:15:00Z",
+      "sport_title": "MMA",
+      "home_team": "Charles Oliveira",
+      "away_team": "Diego Lopes",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Charles Oliveira": {
+          "books": {
+            "sportsbet": {
+              "price": 1.68,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.67,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.7613607038123167
+        },
+        "Diego Lopes": {
+          "books": {
+            "sportsbet": {
+              "price": 2.2,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.2,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.313437894801713
+        }
+      }
+    },
+    "c0d24eeb24d69c7f938f38f857924c72": {
+      "commence_time": "2026-12-31T05:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Justin Gaethje",
+      "away_team": "Ilia Topuria",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "944dd8a4945ba0df2c4370de73387c5d": {
+      "commence_time": "2026-12-31T17:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Conor McGregor",
+      "away_team": "Jorge Masvidal",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "f270ef6ee2185e18fb06a519ce69ff22": {
+      "commence_time": "2027-01-01T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Natalia Silva",
+      "away_team": "Alexa Grasso",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "8488c2a34f7093513d463d4b2730572e": {
+      "commence_time": "2027-01-01T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Khamzat Chimaev",
+      "away_team": "Paulo Henrique Costa",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "e697d4df59aa825d85fa764db999757f": {
+      "commence_time": "2027-01-01T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Sean Strickland",
+      "away_team": "Khamzat Chimaev",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "408347757571816aeae5ff71d1fd3849": {
+      "commence_time": "2027-01-01T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Max Holloway",
+      "away_team": "Paddy Pimblett",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "ead94688d843f96aba0f1486ce663b61": {
+      "commence_time": "2027-01-01T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Sean Strickland",
+      "away_team": "Nassourdine Imavov",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "8ecba67676067ae49594bb3f9bc86673": {
+      "commence_time": "2027-01-01T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Valentina Shevchenko",
+      "away_team": "Natalia Silva",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "b08c09e345517992e3b0c5aa60469267": {
+      "commence_time": "2027-01-24T01:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Gabriel Bonfim",
+      "away_team": "Sean Brady",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "17bcd84de1b1485471a9d682cfe279ed": {
+      "commence_time": "2027-01-31T04:30:00Z",
+      "sport_title": "MMA",
+      "home_team": "Carlos Prates",
+      "away_team": "Michael Morales",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Carlos Prates": {
+          "books": {
+            "sportsbet": {
+              "price": 1.53,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.58,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.649200325577954
+        },
+        "Michael Morales": {
+          "books": {
+            "sportsbet": {
+              "price": 2.39,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.4,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.5403565904095085
+        }
+      }
+    },
+    "ae2d8dbd5af0e0cb50bad15082c50b71": {
+      "commence_time": "2027-01-31T05:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Joshua Van",
+      "away_team": "Manel Kape",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {
+        "Joshua Van": {
+          "books": {
+            "sportsbet": {
+              "price": 1.72,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 1.75,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 1.8261625380269444
+        },
+        "Manel Kape": {
+          "books": {
+            "sportsbet": {
+              "price": 2.1,
+              "title": "SportsBet"
+            },
+            "ladbrokes_au": {
+              "price": 2.1,
+              "title": "Ladbrokes"
+            }
+          },
+          "fair_odds": 2.210415570752236
+        }
+      }
+    },
+    "f9372526439f374b4044fe1882c24df9": {
+      "commence_time": "2027-02-06T20:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Bogdan Guskov",
+      "away_team": "Robert Whittaker",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "041f81fb9129cc14bf131d1a4474681c": {
+      "commence_time": "2027-02-06T22:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Quillan Salkilld",
+      "away_team": "Benoit Saint-Denis",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "a07b585e39e3bdba3b3d2692e0552524": {
+      "commence_time": "2027-04-25T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Islam Makhachev",
+      "away_team": "Carlos Prates",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "5f889b13fd30ec2449fda285a1343314": {
+      "commence_time": "2027-04-25T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Islam Makhachev",
+      "away_team": "Michael Morales",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "a937ca5a3966417458788442d90d953f": {
+      "commence_time": "2027-06-27T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Alex Volkanovski",
+      "away_team": "Jean Silva",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "48a262741dc76111ac60e56190fb4407": {
+      "commence_time": "2027-06-27T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Petr Yan",
+      "away_team": "Sean O'Malley",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "fcee675894f8285afc8daf0808198b74": {
+      "commence_time": "2027-07-02T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Islam Makhachev",
+      "away_team": "Kamaru Usman",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "9f2a5922ae9758c3b18ad1a31ea88959": {
+      "commence_time": "2027-07-11T00:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Paddy Pimblett",
+      "away_team": "Conor McGregor",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "d6f19cd9b3e49b813cf2dfe131b480dc": {
+      "commence_time": "2027-07-25T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Petr Yan",
+      "away_team": "Song Yadong",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "51c1b5be2ac155f167f99a26ed20bf4d": {
+      "commence_time": "2027-08-01T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Magomed Ankalaev",
+      "away_team": "Carlos Ulberg",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "0d48546636ab555d10e35fa641b41eb1": {
+      "commence_time": "2027-08-01T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Magomed Ankalaev",
+      "away_team": "Jiri Prochazka",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "829902d2c0aa457978027b0478d0f48e": {
+      "commence_time": "2027-08-01T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Kayla Harrison",
+      "away_team": "Valentina Shevchenko",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "04ba8611730f21fa9f0d12fa539c4f01": {
+      "commence_time": "2027-10-25T02:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Justin Gaethje",
+      "away_team": "Alex Volkanovski",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "5967c5d718610dbcd151b3516a53a922": {
+      "commence_time": "2027-12-02T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Ciryl Gane",
+      "away_team": "Alexander Volkov",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "c9dca1dd57693a5dbc247c7f9cced891": {
+      "commence_time": "2027-12-02T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Tom Aspinall",
+      "away_team": "Ciryl Gane",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "0943ede9ca8b47dc9a72e5d1b8dea00c": {
+      "commence_time": "2027-12-02T03:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Kayla Harrison",
+      "away_team": "Joselyne Edwards",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
+    "a161950b3a1d3cb63af59f18d045e0b5": {
+      "commence_time": "2028-07-30T04:00:00Z",
+      "sport_title": "MMA",
+      "home_team": "Justin Gaethje",
+      "away_team": "Arman Tsarukyan",
+      "closed": false,
+      "as_of": "2026-12-10T00:05:06Z",
+      "outcomes": {}
+    },
     "b714a64a195c405224ef08bb102bc246": {
       "commence_time": "2027-03-17T08:30:00Z",
       "sport_title": "AFL",
       "home_team": "Sydney Swans",
       "away_team": "Geelong Cats",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Geelong Cats": {
@@ -43,7 +1151,7 @@
       "sport_title": "AFL",
       "home_team": "Fremantle Dockers",
       "away_team": "Western Bulldogs",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Fremantle Dockers": {
@@ -79,7 +1187,7 @@
       "sport_title": "AFL",
       "home_team": "Hawthorn Hawks",
       "away_team": "Brisbane Lions",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Brisbane Lions": {
@@ -115,7 +1223,7 @@
       "sport_title": "AFL",
       "home_team": "Richmond Tigers",
       "away_team": "Carlton Blues",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Carlton Blues": {
@@ -151,7 +1259,7 @@
       "sport_title": "AFL",
       "home_team": "Adelaide Crows",
       "away_team": "GWS GIANTS",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Adelaide Crows": {
@@ -187,7 +1295,7 @@
       "sport_title": "AFL",
       "home_team": "St Kilda Saints",
       "away_team": "Collingwood Magpies",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Collingwood Magpies": {
@@ -223,7 +1331,7 @@
       "sport_title": "AFL",
       "home_team": "North Melbourne Kangaroos",
       "away_team": "Port Adelaide Power",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "North Melbourne Kangaroos": {
@@ -259,7 +1367,7 @@
       "sport_title": "AFL",
       "home_team": "Melbourne Demons",
       "away_team": "Essendon Bombers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Essendon Bombers": {
@@ -295,7 +1403,7 @@
       "sport_title": "AFL",
       "home_team": "West Coast Eagles",
       "away_team": "Gold Coast Suns",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Gold Coast Suns": {
@@ -331,7 +1439,7 @@
       "sport_title": "AFL",
       "home_team": "Brisbane Lions",
       "away_team": "Collingwood Magpies",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Brisbane Lions": {
@@ -359,7 +1467,7 @@
       "sport_title": "AFL",
       "home_team": "North Melbourne Kangaroos",
       "away_team": "Carlton Blues",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Carlton Blues": {
@@ -387,7 +1495,7 @@
       "sport_title": "AFL",
       "home_team": "Fremantle Dockers",
       "away_team": "Adelaide Crows",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Adelaide Crows": {
@@ -415,7 +1523,7 @@
       "sport_title": "AFL",
       "home_team": "GWS GIANTS",
       "away_team": "West Coast Eagles",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "GWS GIANTS": {
@@ -443,7 +1551,7 @@
       "sport_title": "AFL",
       "home_team": "Gold Coast Suns",
       "away_team": "Richmond Tigers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Gold Coast Suns": {
@@ -471,7 +1579,7 @@
       "sport_title": "AFL",
       "home_team": "Port Adelaide Power",
       "away_team": "Melbourne Demons",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Melbourne Demons": {
@@ -499,7 +1607,7 @@
       "sport_title": "AFL",
       "home_team": "Essendon Bombers",
       "away_team": "Sydney Swans",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Essendon Bombers": {
@@ -527,7 +1635,7 @@
       "sport_title": "AFL",
       "home_team": "Western Bulldogs",
       "away_team": "St Kilda Saints",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "St Kilda Saints": {
@@ -555,7 +1663,7 @@
       "sport_title": "AFL",
       "home_team": "Geelong Cats",
       "away_team": "Hawthorn Hawks",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Geelong Cats": {
@@ -583,7 +1691,7 @@
       "sport_title": "NRL",
       "home_team": "Parramatta Eels",
       "away_team": "Gold Coast Titans",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Gold Coast Titans": {
@@ -619,7 +1727,7 @@
       "sport_title": "NRL",
       "home_team": "Melbourne Storm",
       "away_team": "Wests Tigers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Melbourne Storm": {
@@ -655,7 +1763,7 @@
       "sport_title": "NRL",
       "home_team": "Sydney Roosters",
       "away_team": "Brisbane Broncos",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Brisbane Broncos": {
@@ -691,7 +1799,7 @@
       "sport_title": "NRL",
       "home_team": "New Zealand Warriors",
       "away_team": "Canterbury Bulldogs",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Canterbury Bulldogs": {
@@ -727,7 +1835,7 @@
       "sport_title": "NRL",
       "home_team": "St George Illawarra Dragons",
       "away_team": "North Queensland Cowboys",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "North Queensland Cowboys": {
@@ -763,7 +1871,7 @@
       "sport_title": "NRL",
       "home_team": "Dolphins",
       "away_team": "Cronulla Sutherland Sharks",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Cronulla Sutherland Sharks": {
@@ -799,7 +1907,7 @@
       "sport_title": "NRL",
       "home_team": "Newcastle Knights",
       "away_team": "Penrith Panthers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Newcastle Knights": {
@@ -835,7 +1943,7 @@
       "sport_title": "NRL",
       "home_team": "Perth Bears",
       "away_team": "Manly Warringah Sea Eagles",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Manly Warringah Sea Eagles": {
@@ -871,7 +1979,7 @@
       "sport_title": "NRL",
       "home_team": "Canberra Raiders",
       "away_team": "South Sydney Rabbitohs",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Canberra Raiders": {
@@ -907,7 +2015,7 @@
       "sport_title": "NRL",
       "home_team": "Parramatta Eels",
       "away_team": "Canterbury Bulldogs",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Canterbury Bulldogs": {
@@ -935,7 +2043,7 @@
       "sport_title": "NRL",
       "home_team": "St George Illawarra Dragons",
       "away_team": "Dolphins",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Dolphins": {
@@ -963,7 +2071,7 @@
       "sport_title": "NRL",
       "home_team": "South Sydney Rabbitohs",
       "away_team": "Sydney Roosters",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "South Sydney Rabbitohs": {
@@ -991,7 +2099,7 @@
       "sport_title": "NRL",
       "home_team": "Melbourne Storm",
       "away_team": "Newcastle Knights",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Melbourne Storm": {
@@ -1019,7 +2127,7 @@
       "sport_title": "NRL",
       "home_team": "Perth Bears",
       "away_team": "Canberra Raiders",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Canberra Raiders": {
@@ -1047,7 +2155,7 @@
       "sport_title": "NRL",
       "home_team": "Brisbane Broncos",
       "away_team": "Wests Tigers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Brisbane Broncos": {
@@ -1075,7 +2183,7 @@
       "sport_title": "NRL",
       "home_team": "Manly Warringah Sea Eagles",
       "away_team": "Cronulla Sutherland Sharks",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Cronulla Sutherland Sharks": {
@@ -1103,7 +2211,7 @@
       "sport_title": "NRL",
       "home_team": "New Zealand Warriors",
       "away_team": "Penrith Panthers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "New Zealand Warriors": {
@@ -1131,7 +2239,7 @@
       "sport_title": "NRL",
       "home_team": "North Queensland Cowboys",
       "away_team": "Gold Coast Titans",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Gold Coast Titans": {
@@ -1159,7 +2267,7 @@
       "sport_title": "NBA",
       "home_team": "Washington Wizards",
       "away_team": "Orlando Magic",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Orlando Magic": {
@@ -1195,7 +2303,7 @@
       "sport_title": "NBA",
       "home_team": "Charlotte Hornets",
       "away_team": "Brooklyn Nets",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Brooklyn Nets": {
@@ -1231,7 +2339,7 @@
       "sport_title": "NBA",
       "home_team": "Chicago Bulls",
       "away_team": "Indiana Pacers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Chicago Bulls": {
@@ -1267,7 +2375,7 @@
       "sport_title": "NBA",
       "home_team": "Milwaukee Bucks",
       "away_team": "Oklahoma City Thunder",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Milwaukee Bucks": {
@@ -1303,7 +2411,7 @@
       "sport_title": "NBA",
       "home_team": "Houston Rockets",
       "away_team": "Philadelphia 76ers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Houston Rockets": {
@@ -1339,7 +2447,7 @@
       "sport_title": "NBA",
       "home_team": "Atlanta Hawks",
       "away_team": "Philadelphia 76ers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Atlanta Hawks": {
@@ -1367,7 +2475,7 @@
       "sport_title": "NBA",
       "home_team": "Dallas Mavericks",
       "away_team": "San Antonio Spurs",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Dallas Mavericks": {
@@ -1395,7 +2503,7 @@
       "sport_title": "NBA",
       "home_team": "Detroit Pistons",
       "away_team": "Boston Celtics",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Boston Celtics": {
@@ -1423,7 +2531,7 @@
       "sport_title": "NBA",
       "home_team": "Portland Trail Blazers",
       "away_team": "Memphis Grizzlies",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Memphis Grizzlies": {
@@ -1451,7 +2559,7 @@
       "sport_title": "Big Bash",
       "home_team": "Melbourne Renegades",
       "away_team": "Perth Scorchers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Melbourne Renegades": {
@@ -1479,7 +2587,7 @@
       "sport_title": "Big Bash",
       "home_team": "Brisbane Heat",
       "away_team": "Sydney Sixers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Brisbane Heat": {
@@ -1507,7 +2615,7 @@
       "sport_title": "Big Bash",
       "home_team": "Sydney Thunder",
       "away_team": "Adelaide Strikers",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Adelaide Strikers": {
@@ -1535,7 +2643,7 @@
       "sport_title": "Boxing",
       "home_team": "Gradus Kraus",
       "away_team": "Adam Deines",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Adam Deines": {
@@ -1572,7 +2680,7 @@
       "sport_title": "Boxing",
       "home_team": "Aloys Youmbi",
       "away_team": "Artur Mann",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Aloys Youmbi": {
@@ -1621,7 +2729,7 @@
       "sport_title": "Boxing",
       "home_team": "Agit Kabayel",
       "away_team": "Nelson Hysa",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Agit Kabayel": {
@@ -1670,7 +2778,7 @@
       "sport_title": "Boxing",
       "home_team": "David Jimenez",
       "away_team": "Seigo Yuri Akui",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "David Jimenez": {
@@ -1719,7 +2827,7 @@
       "sport_title": "Boxing",
       "home_team": "Kenshiro Teraji",
       "away_team": "Jassiel Amador",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Jassiel Amador": {
@@ -1768,7 +2876,7 @@
       "sport_title": "Boxing",
       "home_team": "Riku Masuda",
       "away_team": "Seiya Tsutsumi",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Riku Masuda": {
@@ -1817,7 +2925,7 @@
       "sport_title": "Boxing",
       "home_team": "Max McIntyre",
       "away_team": "Francis Waitai",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Francis Waitai": {
@@ -1854,7 +2962,7 @@
       "sport_title": "Boxing",
       "home_team": "Jack Massey",
       "away_team": "Andrew Tabiti",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Andrew Tabiti": {
@@ -1891,7 +2999,7 @@
       "sport_title": "Boxing",
       "home_team": "Zak Chelli",
       "away_team": "Jesse Hart",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Jesse Hart": {
@@ -1928,7 +3036,7 @@
       "sport_title": "Boxing",
       "home_team": "Adam Azim",
       "away_team": "Gabriel Gollaz Valenzuela",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Adam Azim": {
@@ -1977,7 +3085,7 @@
       "sport_title": "Boxing",
       "home_team": "Conah Walker",
       "away_team": "Alexis Rocha",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Alexis Rocha": {
@@ -2014,7 +3122,7 @@
       "sport_title": "Boxing",
       "home_team": "Nikita Tszyu",
       "away_team": "Roberto Valenzuela Jr",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2023,7 +3131,7 @@
       "sport_title": "Boxing",
       "home_team": "Emiliano Vargas",
       "away_team": "Omar Juarez",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2032,7 +3140,7 @@
       "sport_title": "Boxing",
       "home_team": "David Benavidez",
       "away_team": "Michal Cieslak",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "David Benavidez": {
@@ -2069,7 +3177,7 @@
       "sport_title": "Boxing",
       "home_team": "Deontay Wilder",
       "away_team": "Martin Bakole",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Deontay Wilder": {
@@ -2106,7 +3214,7 @@
       "sport_title": "Boxing",
       "home_team": "Tyson Fury",
       "away_team": "Anthony Joshua",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2115,7 +3223,7 @@
       "sport_title": "Boxing",
       "home_team": "Erislandy Lara",
       "away_team": "Tim Tszyu",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2124,7 +3232,7 @@
       "sport_title": "Boxing",
       "home_team": "Anthony Cacace",
       "away_team": "Nick Ball",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Anthony Cacace": {
@@ -2161,7 +3269,7 @@
       "sport_title": "Boxing",
       "home_team": "Brian Norman Jr",
       "away_team": "Abel Ramos",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2170,7 +3278,7 @@
       "sport_title": "Boxing",
       "home_team": "Devin Haney",
       "away_team": "Liam Paro",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2179,7 +3287,7 @@
       "sport_title": "Boxing",
       "home_team": "Chantelle Cameron",
       "away_team": "Mikaela Mayer",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2188,7 +3296,7 @@
       "sport_title": "Boxing",
       "home_team": "Jake Paul",
       "away_team": "Cédric Doumbé",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Cédric Doumbé": {
@@ -2225,7 +3333,7 @@
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
       "away_team": "Agit Kabayel",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2234,7 +3342,7 @@
       "sport_title": "Boxing",
       "home_team": "Fabio Wardley",
       "away_team": "Agit Kabayel",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2243,7 +3351,7 @@
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
       "away_team": "Anthony Joshua",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2252,7 +3360,7 @@
       "sport_title": "Boxing",
       "home_team": "Anthony Joshua",
       "away_team": "Fabio Wardley",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2261,7 +3369,7 @@
       "sport_title": "Boxing",
       "home_team": "Oleksandr Usyk",
       "away_team": "Daniel Dubois",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2270,7 +3378,7 @@
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
       "away_team": "Richard Riakporhe",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2279,7 +3387,7 @@
       "sport_title": "Boxing",
       "home_team": "Daniel Dubois",
       "away_team": "Tyson Fury",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2288,7 +3396,7 @@
       "sport_title": "Boxing",
       "home_team": "Fabio Wardley",
       "away_team": "Deontay Wilder",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2297,7 +3405,7 @@
       "sport_title": "Boxing",
       "home_team": "Fabio Wardley",
       "away_team": "Filip Hrgović",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2306,7 +3414,7 @@
       "sport_title": "Boxing",
       "home_team": "Tyson Fury",
       "away_team": "Fabio Wardley",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2315,7 +3423,7 @@
       "sport_title": "Boxing",
       "home_team": "Ryan Garner",
       "away_team": "James Dickens",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2324,7 +3432,7 @@
       "sport_title": "Boxing",
       "home_team": "Amanda Serrano",
       "away_team": "Skye Falzon",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2333,7 +3441,7 @@
       "sport_title": "Boxing",
       "home_team": "Jacob Bank",
       "away_team": "Zhanibek Alimkhanuly",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2342,7 +3450,7 @@
       "sport_title": "Boxing",
       "home_team": "Jaron Ennis",
       "away_team": "Josh Kelly",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2360,7 +3468,7 @@
       "sport_title": "MMA",
       "home_team": "Adam Cullen",
       "away_team": "Jefferson André",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2369,7 +3477,7 @@
       "sport_title": "MMA",
       "home_team": "Nathan Fletcher",
       "away_team": "Danilo Adreani",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2378,7 +3486,7 @@
       "sport_title": "MMA",
       "home_team": "Jack Humphries",
       "away_team": "João Antônio",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2387,7 +3495,7 @@
       "sport_title": "MMA",
       "home_team": "Shay Ingram",
       "away_team": "Steffen Rossevatn",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2396,7 +3504,7 @@
       "sport_title": "MMA",
       "home_team": "Joe Fields",
       "away_team": "Samir Faiddine",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2405,7 +3513,7 @@
       "sport_title": "MMA",
       "home_team": "Ieuan Davies",
       "away_team": "Jordan Vucenic",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2414,7 +3522,7 @@
       "sport_title": "MMA",
       "home_team": "Arman Tsarukyan",
       "away_team": "Anthony Pettis",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2423,7 +3531,7 @@
       "sport_title": "MMA",
       "home_team": "Sergio Pettis",
       "away_team": "Cody Garbrandt",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2432,7 +3540,7 @@
       "sport_title": "MMA",
       "home_team": "Henry Cejudo",
       "away_team": "Song Yadong",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2441,7 +3549,7 @@
       "sport_title": "MMA",
       "home_team": "Enrique Hecher Sosa",
       "away_team": "Abdul Hussein",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Abdul Hussein": {
@@ -2469,7 +3577,7 @@
       "sport_title": "MMA",
       "home_team": "Akbar Abdullaev",
       "away_team": "Mairon Santos",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Akbar Abdullaev": {
@@ -2497,7 +3605,7 @@
       "sport_title": "MMA",
       "home_team": "Jafel Filho",
       "away_team": "Bruno Silva",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Bruno Silva": {
@@ -2525,7 +3633,7 @@
       "sport_title": "MMA",
       "home_team": "Elves Brenner",
       "away_team": "Mateusz Rebecki",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Elves Brenner": {
@@ -2553,7 +3661,7 @@
       "sport_title": "MMA",
       "home_team": "Gabriel Santos",
       "away_team": "Luke Riley",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Gabriel Santos": {
@@ -2581,7 +3689,7 @@
       "sport_title": "MMA",
       "home_team": "Ion Cutelaba",
       "away_team": "Magomed Tuchalov",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Ion Cutelaba": {
@@ -2609,7 +3717,7 @@
       "sport_title": "MMA",
       "home_team": "Islam Dulatov",
       "away_team": "Levan Chokheli",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Islam Dulatov": {
@@ -2637,7 +3745,7 @@
       "sport_title": "MMA",
       "home_team": "Ivan Gnizditskiy",
       "away_team": "Uran Satybaldiev",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Ivan Gnizditskiy": {
@@ -2665,7 +3773,7 @@
       "sport_title": "MMA",
       "home_team": "Jun Yong Park",
       "away_team": "Marco Tulio Silva",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Jun Yong Park": {
@@ -2693,7 +3801,7 @@
       "sport_title": "MMA",
       "home_team": "Mario Pinto",
       "away_team": "Sergey Spivak",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Mario Pinto": {
@@ -2721,7 +3829,7 @@
       "sport_title": "MMA",
       "home_team": "Matthieu Duclos",
       "away_team": "Modestino Rodrigues",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Matthieu Duclos": {
@@ -2749,7 +3857,7 @@
       "sport_title": "MMA",
       "home_team": "Mehemmedeli Osmanli",
       "away_team": "Pavel Andrusca",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Mehemmedeli Osmanli": {
@@ -2777,7 +3885,7 @@
       "sport_title": "MMA",
       "home_team": "Modestino Rodrigues",
       "away_team": "Matthieu Letho",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -2786,7 +3894,7 @@
       "sport_title": "MMA",
       "home_team": "Ian Garry",
       "away_team": "Yaroslav Amosov",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Ian Garry": {
@@ -2814,7 +3922,7 @@
       "sport_title": "MMA",
       "home_team": "Israel Adesanya",
       "away_team": "Shara Magomedov",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Israel Adesanya": {
@@ -2837,390 +3945,12 @@
         }
       }
     },
-    "579d237070d5d36330194867176cb694": {
-      "commence_time": "2026-12-13T03:30:00Z",
-      "sport_title": "MMA",
-      "home_team": "Sergey Pavlovich",
-      "away_team": "Alex Pereira",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {
-        "Alex Pereira": {
-          "books": {
-            "sportsbet": {
-              "price": 2.54,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 2.5,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 2.6744696657036733
-        },
-        "Sergey Pavlovich": {
-          "books": {
-            "sportsbet": {
-              "price": 1.48,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 1.53,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 1.5972040106081968
-        }
-      }
-    },
-    "a76e5fe6c1ea7ed1398b624857d980fc": {
-      "commence_time": "2026-12-13T04:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Charles Oliveira",
-      "away_team": "Diego Lopes",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {
-        "Charles Oliveira": {
-          "books": {
-            "sportsbet": {
-              "price": 1.61,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 1.64,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 1.714298596629657
-        },
-        "Diego Lopes": {
-          "books": {
-            "sportsbet": {
-              "price": 2.25,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 2.3,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 2.399974751061244
-        }
-      }
-    },
-    "c0d24eeb24d69c7f938f38f857924c72": {
-      "commence_time": "2026-12-31T05:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Justin Gaethje",
-      "away_team": "Ilia Topuria",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "944dd8a4945ba0df2c4370de73387c5d": {
-      "commence_time": "2026-12-31T17:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Conor McGregor",
-      "away_team": "Jorge Masvidal",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "f270ef6ee2185e18fb06a519ce69ff22": {
-      "commence_time": "2027-01-01T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Natalia Silva",
-      "away_team": "Alexa Grasso",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "8488c2a34f7093513d463d4b2730572e": {
-      "commence_time": "2027-01-01T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Khamzat Chimaev",
-      "away_team": "Paulo Henrique Costa",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "e697d4df59aa825d85fa764db999757f": {
-      "commence_time": "2027-01-01T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Sean Strickland",
-      "away_team": "Khamzat Chimaev",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "408347757571816aeae5ff71d1fd3849": {
-      "commence_time": "2027-01-01T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Max Holloway",
-      "away_team": "Paddy Pimblett",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "ead94688d843f96aba0f1486ce663b61": {
-      "commence_time": "2027-01-01T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Sean Strickland",
-      "away_team": "Nassourdine Imavov",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "8ecba67676067ae49594bb3f9bc86673": {
-      "commence_time": "2027-01-01T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Valentina Shevchenko",
-      "away_team": "Natalia Silva",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
     "72f8e455cf7ea9870ba0a5b4efb10def": {
       "commence_time": "2027-01-13T03:00:00Z",
       "sport_title": "MMA",
       "home_team": "Sergey Pavlovich",
       "away_team": "Alex Pereira",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "b08c09e345517992e3b0c5aa60469267": {
-      "commence_time": "2027-01-23T23:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Gabriel Bonfim",
-      "away_team": "Sean Brady",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "17bcd84de1b1485471a9d682cfe279ed": {
-      "commence_time": "2027-01-31T04:30:00Z",
-      "sport_title": "MMA",
-      "home_team": "Carlos Prates",
-      "away_team": "Michael Morales",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {
-        "Carlos Prates": {
-          "books": {
-            "sportsbet": {
-              "price": 1.53,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 1.58,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 1.649200325577954
-        },
-        "Michael Morales": {
-          "books": {
-            "sportsbet": {
-              "price": 2.39,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 2.4,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 2.5403565904095085
-        }
-      }
-    },
-    "ae2d8dbd5af0e0cb50bad15082c50b71": {
-      "commence_time": "2027-01-31T05:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Joshua Van",
-      "away_team": "Manel Kape",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {
-        "Joshua Van": {
-          "books": {
-            "sportsbet": {
-              "price": 1.72,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 1.75,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 1.8261625380269444
-        },
-        "Manel Kape": {
-          "books": {
-            "sportsbet": {
-              "price": 2.1,
-              "title": "SportsBet"
-            },
-            "ladbrokes_au": {
-              "price": 2.1,
-              "title": "Ladbrokes"
-            }
-          },
-          "fair_odds": 2.210415570752236
-        }
-      }
-    },
-    "f9372526439f374b4044fe1882c24df9": {
-      "commence_time": "2027-02-06T20:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Bogdan Guskov",
-      "away_team": "Robert Whittaker",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "041f81fb9129cc14bf131d1a4474681c": {
-      "commence_time": "2027-02-06T22:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Quillan Salkilld",
-      "away_team": "Benoit Saint-Denis",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "a07b585e39e3bdba3b3d2692e0552524": {
-      "commence_time": "2027-04-25T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Islam Makhachev",
-      "away_team": "Carlos Prates",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "5f889b13fd30ec2449fda285a1343314": {
-      "commence_time": "2027-04-25T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Islam Makhachev",
-      "away_team": "Michael Morales",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "a937ca5a3966417458788442d90d953f": {
-      "commence_time": "2027-06-27T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Alex Volkanovski",
-      "away_team": "Jean Silva",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "48a262741dc76111ac60e56190fb4407": {
-      "commence_time": "2027-06-27T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Petr Yan",
-      "away_team": "Sean O'Malley",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "fcee675894f8285afc8daf0808198b74": {
-      "commence_time": "2027-07-02T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Islam Makhachev",
-      "away_team": "Kamaru Usman",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "9f2a5922ae9758c3b18ad1a31ea88959": {
-      "commence_time": "2027-07-11T00:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Paddy Pimblett",
-      "away_team": "Conor McGregor",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "d6f19cd9b3e49b813cf2dfe131b480dc": {
-      "commence_time": "2027-07-25T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Petr Yan",
-      "away_team": "Song Yadong",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "51c1b5be2ac155f167f99a26ed20bf4d": {
-      "commence_time": "2027-08-01T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Magomed Ankalaev",
-      "away_team": "Carlos Ulberg",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "0d48546636ab555d10e35fa641b41eb1": {
-      "commence_time": "2027-08-01T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Magomed Ankalaev",
-      "away_team": "Jiri Prochazka",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "829902d2c0aa457978027b0478d0f48e": {
-      "commence_time": "2027-08-01T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Kayla Harrison",
-      "away_team": "Valentina Shevchenko",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "04ba8611730f21fa9f0d12fa539c4f01": {
-      "commence_time": "2027-10-25T02:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Justin Gaethje",
-      "away_team": "Alex Volkanovski",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "5967c5d718610dbcd151b3516a53a922": {
-      "commence_time": "2027-12-02T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Ciryl Gane",
-      "away_team": "Alexander Volkov",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "c9dca1dd57693a5dbc247c7f9cced891": {
-      "commence_time": "2027-12-02T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Tom Aspinall",
-      "away_team": "Ciryl Gane",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "0943ede9ca8b47dc9a72e5d1b8dea00c": {
-      "commence_time": "2027-12-02T03:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Kayla Harrison",
-      "away_team": "Joselyne Edwards",
-      "closed": false,
-      "as_of": "2026-11-28T20:10:40Z",
-      "outcomes": {}
-    },
-    "a161950b3a1d3cb63af59f18d045e0b5": {
-      "commence_time": "2028-07-30T04:00:00Z",
-      "sport_title": "MMA",
-      "home_team": "Justin Gaethje",
-      "away_team": "Arman Tsarukyan",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {}
     },
@@ -3229,7 +3959,7 @@
       "sport_title": "EPL",
       "home_team": "Everton",
       "away_team": "Liverpool",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Everton": {
@@ -3278,7 +4008,7 @@
       "sport_title": "EPL",
       "home_team": "Fulham",
       "away_team": "Bournemouth",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Bournemouth": {
@@ -3327,7 +4057,7 @@
       "sport_title": "EPL",
       "home_team": "Brighton and Hove Albion",
       "away_team": "Newcastle United",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Brighton and Hove Albion": {
@@ -3376,7 +4106,7 @@
       "sport_title": "EPL",
       "home_team": "Crystal Palace",
       "away_team": "Hull City",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Crystal Palace": {
@@ -3425,7 +4155,7 @@
       "sport_title": "EPL",
       "home_team": "Sunderland",
       "away_team": "Tottenham Hotspur",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Sunderland": {
@@ -3474,7 +4204,7 @@
       "sport_title": "EPL",
       "home_team": "Arsenal",
       "away_team": "Manchester City",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Arsenal": {
@@ -3523,7 +4253,7 @@
       "sport_title": "EPL",
       "home_team": "Coventry City",
       "away_team": "Ipswich Town",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Coventry City": {
@@ -3572,7 +4302,7 @@
       "sport_title": "EPL",
       "home_team": "Chelsea",
       "away_team": "Crystal Palace",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Chelsea": {
@@ -3621,7 +4351,7 @@
       "sport_title": "EPL",
       "home_team": "Hull City",
       "away_team": "Nottingham Forest",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Hull City": {
@@ -3670,7 +4400,7 @@
       "sport_title": "EPL",
       "home_team": "Manchester City",
       "away_team": "Leeds United",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Leeds United": {
@@ -3719,7 +4449,7 @@
       "sport_title": "EPL",
       "home_team": "Liverpool",
       "away_team": "Sunderland",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Liverpool": {
@@ -3768,7 +4498,7 @@
       "sport_title": "EPL",
       "home_team": "Brentford",
       "away_team": "Arsenal",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Arsenal": {
@@ -3817,7 +4547,7 @@
       "sport_title": "EPL",
       "home_team": "Aston Villa",
       "away_team": "Everton",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Aston Villa": {
@@ -3866,7 +4596,7 @@
       "sport_title": "EPL",
       "home_team": "Bournemouth",
       "away_team": "Brighton and Hove Albion",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Bournemouth": {
@@ -3915,7 +4645,7 @@
       "sport_title": "EPL",
       "home_team": "Newcastle United",
       "away_team": "Manchester United",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Manchester United": {
@@ -3964,7 +4694,7 @@
       "sport_title": "EPL",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Fulham": {
@@ -4013,7 +4743,7 @@
       "sport_title": "A-League",
       "home_team": "Western Sydney Wanderers",
       "away_team": "Perth Glory",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Perth Glory": {
@@ -4062,7 +4792,7 @@
       "sport_title": "A-League",
       "home_team": "Wellington Phoenix FC",
       "away_team": "Adelaide United",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Adelaide United": {
@@ -4111,7 +4841,7 @@
       "sport_title": "A-League",
       "home_team": "Sydney FC",
       "away_team": "Melbourne Victory",
-      "closed": false,
+      "closed": true,
       "as_of": "2026-11-28T20:10:40Z",
       "outcomes": {
         "Melbourne Victory": {
