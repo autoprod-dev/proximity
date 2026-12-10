@@ -7,23 +7,23 @@
     "ladbrokes_au",
     "sportsbet"
   ],
-  "updated": "2026-12-10T03:29:12Z",
-  "refresh_hours": 6,
-  "refresh_schedule": "6am and 12pm Sydney",
+  "updated": "2026-12-10T19:00:01Z",
+  "refresh_hours": 24,
+  "refresh_schedule": "6am Sydney (Tier A daily, other sports weekly); 12pm NBA/MMA/tennis when the budget allows",
   "sports_requested": [
     "basketball_nba",
     "mma_mixed_martial_arts"
   ],
   "tennis_keys": [],
   "quota": {
-    "remaining": "496",
-    "used": "4",
-    "credits_this_refresh": 2
+    "remaining": "431",
+    "used": "69",
+    "credits_this_refresh": 47
   },
   "notes": {
     "racing": "no_live_source",
     "tennis": "no_active_atp_wta_tournament",
-    "scope": "v9.2 shows NBA, UFC/MMA and tennis only"
+    "scope": "Today view shows NBA, UFC/MMA and tennis; the Board (board.json) has every sport"
   },
   "sports_ok": [
     "basketball_nba",
@@ -43,30 +43,30 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Charlotte Hornets",
-              "price": 2.61
+              "price": 2.57
             },
             {
               "name": "New York Knicks",
-              "price": 1.52
+              "price": 1.54
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Charlotte Hornets",
-              "price": 2.55
+              "price": 2.45
             },
             {
               "name": "New York Knicks",
-              "price": 1.52
+              "price": 1.55
             }
           ]
         }
@@ -83,26 +83,26 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Chicago Bulls",
-              "price": 3.6
+              "price": 3.85
             },
             {
               "name": "Orlando Magic",
-              "price": 1.31
+              "price": 1.28
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Chicago Bulls",
-              "price": 3.5
+              "price": 3.6
             },
             {
               "name": "Orlando Magic",
@@ -123,30 +123,30 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Detroit Pistons",
-              "price": 2.69
+              "price": 2.54
             },
             {
               "name": "Philadelphia 76ers",
-              "price": 1.49
+              "price": 1.55
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Detroit Pistons",
-              "price": 2.6
+              "price": 2.5
             },
             {
               "name": "Philadelphia 76ers",
-              "price": 1.5
+              "price": 1.53
             }
           ]
         }
@@ -163,22 +163,22 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Indiana Pacers",
-              "price": 1.52
+              "price": 1.51
             },
             {
               "name": "Washington Wizards",
-              "price": 2.62
+              "price": 2.64
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Indiana Pacers",
@@ -203,22 +203,22 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Brooklyn Nets",
-              "price": 1.88
+              "price": 1.91
             },
             {
               "name": "New Orleans Pelicans",
-              "price": 1.96
+              "price": 1.93
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Brooklyn Nets",
@@ -243,22 +243,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
-          "outcomes": [
-            {
-              "name": "Cleveland Cavaliers",
-              "price": 1.95
-            },
-            {
-              "name": "Miami Heat",
-              "price": 1.89
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Cleveland Cavaliers",
@@ -266,7 +251,22 @@
             },
             {
               "name": "Miami Heat",
-              "price": 1.8
+              "price": 1.83
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-10T19:01:51Z",
+          "outcomes": [
+            {
+              "name": "Cleveland Cavaliers",
+              "price": 2.0
+            },
+            {
+              "name": "Miami Heat",
+              "price": 1.82
             }
           ]
         }
@@ -283,7 +283,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Dallas Mavericks",
@@ -291,18 +291,18 @@
             },
             {
               "name": "Portland Trail Blazers",
-              "price": 1.98
+              "price": 1.99
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Dallas Mavericks",
-              "price": 1.85
+              "price": 1.83
             },
             {
               "name": "Portland Trail Blazers",
@@ -323,26 +323,26 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Milwaukee Bucks",
-              "price": 3.2
+              "price": 3.22
             },
             {
               "name": "Toronto Raptors",
-              "price": 1.37
+              "price": 1.36
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Milwaukee Bucks",
-              "price": 3.05
+              "price": 3.1
             },
             {
               "name": "Toronto Raptors",
@@ -363,30 +363,30 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Oklahoma City Thunder",
-              "price": 1.66
+              "price": 1.59
             },
             {
               "name": "Phoenix Suns",
-              "price": 2.27
+              "price": 2.44
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Oklahoma City Thunder",
-              "price": 1.64
+              "price": 1.62
             },
             {
               "name": "Phoenix Suns",
-              "price": 2.25
+              "price": 2.3
             }
           ]
         }
@@ -403,22 +403,22 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Denver Nuggets",
-              "price": 1.88
+              "price": 1.87
             },
             {
               "name": "Golden State Warriors",
-              "price": 1.96
+              "price": 1.98
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Denver Nuggets",
@@ -426,7 +426,7 @@
             },
             {
               "name": "Golden State Warriors",
-              "price": 1.98
+              "price": 1.96
             }
           ]
         }
@@ -443,22 +443,22 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Los Angeles Lakers",
-              "price": 1.44
+              "price": 1.4
             },
             {
               "name": "Utah Jazz",
-              "price": 2.91
+              "price": 3.05
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Los Angeles Lakers",
@@ -483,22 +483,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
-          "outcomes": [
-            {
-              "name": "Minnesota Timberwolves",
-              "price": 1.26
-            },
-            {
-              "name": "Sacramento Kings",
-              "price": 4.05
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Minnesota Timberwolves",
@@ -506,7 +491,22 @@
             },
             {
               "name": "Sacramento Kings",
-              "price": 4.0
+              "price": 4.15
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-10T19:01:51Z",
+          "outcomes": [
+            {
+              "name": "Minnesota Timberwolves",
+              "price": 1.26
+            },
+            {
+              "name": "Sacramento Kings",
+              "price": 3.9
             }
           ]
         }
@@ -523,7 +523,22 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
+          "outcomes": [
+            {
+              "name": "Houston Rockets",
+              "price": 1.24
+            },
+            {
+              "name": "Los Angeles Clippers",
+              "price": 4.25
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Houston Rockets",
@@ -531,22 +546,7 @@
             },
             {
               "name": "Los Angeles Clippers",
-              "price": 4.15
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
-          "outcomes": [
-            {
-              "name": "Houston Rockets",
-              "price": 1.26
-            },
-            {
-              "name": "Los Angeles Clippers",
-              "price": 3.9
+              "price": 4.0
             }
           ]
         }
@@ -563,30 +563,30 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:28:15Z",
+          "last_update": "2026-12-10T19:01:22Z",
           "outcomes": [
             {
               "name": "Boston Celtics",
-              "price": 2.24
+              "price": 2.1
             },
             {
               "name": "San Antonio Spurs",
-              "price": 1.68
+              "price": 1.77
             }
           ]
         },
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:47Z",
+          "last_update": "2026-12-10T19:01:51Z",
           "outcomes": [
             {
               "name": "Boston Celtics",
-              "price": 2.25
+              "price": 2.05
             },
             {
               "name": "San Antonio Spurs",
-              "price": 1.67
+              "price": 1.77
             }
           ]
         }
@@ -611,6 +611,51 @@
       "bookmakers": []
     },
     {
+      "id": "1838f435bfb2b179b8bfc3c0f13fd38f",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-12T16:00:00Z",
+      "home_team": "Bahram Rajabzadeh",
+      "away_team": "Sina Karimian",
+      "bookmakers": []
+    },
+    {
+      "id": "9f7fb924040b4b24e4858e24a7ab378c",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-12T16:00:00Z",
+      "home_team": "Chico Kwasi",
+      "away_team": "Mohammed Hamdi",
+      "bookmakers": []
+    },
+    {
+      "id": "cabdad06dda07ae1bf8c45d4fb989ca9",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-12T16:00:00Z",
+      "home_team": "Donovan Wisse",
+      "away_team": "Stefan Latescu",
+      "bookmakers": []
+    },
+    {
+      "id": "2744b539ea637c4b0e1b52a9d95fabe5",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-12T19:00:00Z",
+      "home_team": "Mory Kromah",
+      "away_team": "Antonio Plazibat",
+      "bookmakers": []
+    },
+    {
+      "id": "14983d4ce5decfe23e67736d761333c8",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-12T19:00:00Z",
+      "home_team": "Mohamed Touchassie",
+      "away_team": "Tarik Khbabez",
+      "bookmakers": []
+    },
+    {
       "id": "2ec97c76610330b584459c0ae2a87b1f",
       "sport_key": "mma_mixed_martial_arts",
       "sport_title": "MMA",
@@ -621,15 +666,15 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Nilson Rojas",
-              "price": 2.65
+              "price": 2.75
             },
             {
               "name": "Roque Conceicao",
-              "price": 1.5
+              "price": 1.46
             }
           ]
         }
@@ -646,7 +691,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Angela Hill",
@@ -671,15 +716,15 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "John Yannis",
-              "price": 2.2
+              "price": 2.3
             },
             {
               "name": "Malcolm Wellmaker",
-              "price": 1.67
+              "price": 1.62
             }
           ]
         }
@@ -696,7 +741,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Jacqueline Cavalcanti",
@@ -721,7 +766,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Chase Hooper",
@@ -736,7 +781,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Chase Hooper",
@@ -761,7 +806,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Chris Gutierrez",
@@ -786,7 +831,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Junior Tafa",
@@ -811,7 +856,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Ethyn Ewing",
@@ -826,7 +871,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Ethyn Ewing",
@@ -851,7 +896,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Christopher Ewert",
@@ -866,15 +911,15 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Christopher Ewert",
-              "price": 6.6
+              "price": 7.75
             },
             {
               "name": "Damian Pinas",
-              "price": 1.11
+              "price": 1.08
             }
           ]
         }
@@ -891,7 +936,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Jared Gordon",
@@ -916,7 +961,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Brandon Moreno",
@@ -931,7 +976,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Brandon Moreno",
@@ -956,7 +1001,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Alex Pereira",
@@ -971,7 +1016,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Alex Pereira",
@@ -996,7 +1041,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Charles Oliveira",
@@ -1011,15 +1056,15 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Charles Oliveira",
-              "price": 1.67
+              "price": 1.62
             },
             {
               "name": "Diego Lopes",
-              "price": 2.2
+              "price": 2.3
             }
           ]
         }
@@ -1117,7 +1162,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Carlos Prates",
@@ -1132,7 +1177,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Carlos Prates",
@@ -1157,7 +1202,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-10T03:26:03Z",
+          "last_update": "2026-12-10T18:59:59Z",
           "outcomes": [
             {
               "name": "Joshua Van",
@@ -1172,7 +1217,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-10T03:28:35Z",
+          "last_update": "2026-12-10T19:01:12Z",
           "outcomes": [
             {
               "name": "Joshua Van",
