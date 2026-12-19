@@ -7,15 +7,18 @@
     "ladbrokes_au",
     "sportsbet"
   ],
-  "updated": "2026-12-14T03:07:09Z",
+  "updated": "2026-12-19T01:33:04Z",
   "refresh_hours": 24,
   "refresh_schedule": "6am Sydney (Tier A daily, other sports weekly); 12pm NBA/MMA/tennis when the budget allows",
-  "sports_requested": [],
+  "sports_requested": [
+    "basketball_nba",
+    "mma_mixed_martial_arts"
+  ],
   "tennis_keys": [],
   "quota": {
-    "remaining": "403",
-    "used": "97",
-    "credits_this_refresh": 1
+    "remaining": "401",
+    "used": "99",
+    "credits_this_refresh": 2
   },
   "notes": {
     "racing": "no_live_source",
@@ -30,160 +33,730 @@
   "errors": [],
   "events": [
     {
-      "id": "da1f721bc9aa6db90dd73d1f7796417b",
+      "id": "a62f407f6e1208dcff81d624346911e9",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-13T22:10:00Z",
-      "home_team": "Indiana Pacers",
-      "away_team": "Detroit Pistons",
+      "commence_time": "2026-12-19T00:10:00Z",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Oklahoma City Thunder",
       "bookmakers": [
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-13T18:58:59Z",
+          "last_update": "2026-12-19T01:33:49Z",
           "outcomes": [
             {
-              "name": "Detroit Pistons",
-              "price": 2.05
+              "name": "Charlotte Hornets",
+              "price": 1.31
             },
             {
-              "name": "Indiana Pacers",
-              "price": 1.81
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-13T19:01:00Z",
-          "outcomes": [
-            {
-              "name": "Detroit Pistons",
-              "price": 2.1
-            },
-            {
-              "name": "Indiana Pacers",
-              "price": 1.75
+              "name": "Oklahoma City Thunder",
+              "price": 3.35
             }
           ]
         }
       ]
     },
     {
-      "id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+      "id": "ce2e98943ea5c6540da03670737b9fd1",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-13T23:10:00Z",
-      "home_team": "Chicago Bulls",
+      "commence_time": "2026-12-19T00:11:00Z",
+      "home_team": "Washington Wizards",
+      "away_team": "New York Knicks",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "New York Knicks",
+              "price": 1.57
+            },
+            {
+              "name": "Washington Wizards",
+              "price": 2.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3cecb31c2f804bcfeccaa6922b5fee91",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T00:13:00Z",
+      "home_team": "Toronto Raptors",
+      "away_team": "Golden State Warriors",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "Golden State Warriors",
+              "price": 2.2
+            },
+            {
+              "name": "Toronto Raptors",
+              "price": 1.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8d1f260b9ff6b176b16106428da0105",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T00:40:00Z",
+      "home_team": "Boston Celtics",
+      "away_team": "Utah Jazz",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "Boston Celtics",
+              "price": 1.0
+            },
+            {
+              "name": "Utah Jazz",
+              "price": 23.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99a611bb567a29c81d1817f281674209",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T00:40:00Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "Cleveland Cavaliers",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "Cleveland Cavaliers",
+              "price": 3.35
+            },
+            {
+              "name": "Detroit Pistons",
+              "price": 1.31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43cc55052c7a57745a18e19876ab6a5c",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T00:41:00Z",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Orlando Magic",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "Brooklyn Nets",
+              "price": 1.57
+            },
+            {
+              "name": "Orlando Magic",
+              "price": 2.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d635602acc416b9ef25bd0c0fa032440",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T01:10:00Z",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Phoenix Suns",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "Milwaukee Bucks",
+              "price": 3.05
+            },
+            {
+              "name": "Phoenix Suns",
+              "price": 1.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "289f751f39fdc169b7f561f73c13c116",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T01:11:00Z",
+      "home_team": "Memphis Grizzlies",
       "away_team": "Houston Rockets",
       "bookmakers": [
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-13T18:58:59Z",
+          "last_update": "2026-12-19T01:33:49Z",
           "outcomes": [
             {
-              "name": "Chicago Bulls",
-              "price": 4.55
+              "name": "Houston Rockets",
+              "price": 1.1
             },
             {
-              "name": "Houston Rockets",
-              "price": 1.22
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-13T19:01:00Z",
-          "outcomes": [
-            {
-              "name": "Chicago Bulls",
-              "price": 4.1
-            },
-            {
-              "name": "Houston Rockets",
-              "price": 1.24
+              "name": "Memphis Grizzlies",
+              "price": 6.5
             }
           ]
         }
       ]
     },
     {
-      "id": "ad23131e87eabaccf5cc629e9f93d8e3",
+      "id": "23950bc108c9b904ab75e600724a82b9",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-14T00:10:00Z",
+      "commence_time": "2026-12-19T01:11:00Z",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Los Angeles Lakers",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "Los Angeles Lakers",
+              "price": 2.45
+            },
+            {
+              "name": "Minnesota Timberwolves",
+              "price": 1.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec59d150632cfc9bad431464a3499e16",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T01:11:00Z",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Sacramento Kings",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "New Orleans Pelicans",
+              "price": 1.51
+            },
+            {
+              "name": "Sacramento Kings",
+              "price": 2.45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29e4766ce10a58ce47c86c23243d6916",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T01:12:00Z",
       "home_team": "San Antonio Spurs",
+      "away_team": "Chicago Bulls",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-19T01:33:49Z",
+          "outcomes": [
+            {
+              "name": "Chicago Bulls",
+              "price": 4.25
+            },
+            {
+              "name": "San Antonio Spurs",
+              "price": 1.21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "337a082604acb078e9485c194fca3c0f",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-19T01:12:00Z",
+      "home_team": "Miami Heat",
       "away_team": "Los Angeles Clippers",
       "bookmakers": [
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-13T18:58:59Z",
+          "last_update": "2026-12-19T01:33:49Z",
           "outcomes": [
             {
               "name": "Los Angeles Clippers",
-              "price": 3.35
+              "price": 2.85
             },
             {
-              "name": "San Antonio Spurs",
-              "price": 1.35
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-13T19:01:00Z",
-          "outcomes": [
-            {
-              "name": "Los Angeles Clippers",
-              "price": 3.1
-            },
-            {
-              "name": "San Antonio Spurs",
-              "price": 1.38
+              "name": "Miami Heat",
+              "price": 1.41
             }
           ]
         }
       ]
     },
     {
-      "id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+      "id": "1c5cbaaf5324421e87ddbf636a3cc996",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T02:10:00Z",
+      "home_team": "Dzhamal Mavliudov",
+      "away_team": "Justice Cochran",
+      "bookmakers": []
+    },
+    {
+      "id": "d5a91c429c0505727fb4bd190a6aacf1",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T02:35:00Z",
+      "home_team": "Charlie Cleveland",
+      "away_team": "Luther Egerson",
+      "bookmakers": []
+    },
+    {
+      "id": "5d0912376171d3899df3aeb15aae66ae",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T03:00:00Z",
+      "home_team": "Yusuf Esembaev",
+      "away_team": "Themba Gorimbo",
+      "bookmakers": []
+    },
+    {
+      "id": "51cd0b9d4876332d9f1a64fc0a393db7",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T03:25:00Z",
+      "home_team": "Roberto Hernandez",
+      "away_team": "Chris Mecate",
+      "bookmakers": []
+    },
+    {
+      "id": "ab53f684f620e0094dd584362b3c4f16",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T03:50:00Z",
+      "home_team": "Brahyan Zurcher",
+      "away_team": "Damion Nelson",
+      "bookmakers": []
+    },
+    {
+      "id": "6302a775072191cd4a2d78a2407a3e2f",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T04:15:00Z",
+      "home_team": "Shealor Ladd",
+      "away_team": "Wildemar Santos",
+      "bookmakers": []
+    },
+    {
+      "id": "4410598424f8ef02002b6d653d3762c1",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T04:40:00Z",
+      "home_team": "Davi Bittencourt",
+      "away_team": "Mason Carzino-Hartshorn",
+      "bookmakers": []
+    },
+    {
+      "id": "353de0c34dce7e940a91db61f0af7e51",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "home_team": "Adam Niedzwiedz",
+      "away_team": "Dawid Kuczmarski",
+      "bookmakers": []
+    },
+    {
+      "id": "2bb3f65eca24789d5e364c2ad650de30",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "home_team": "Hugo Deux",
+      "away_team": "Adam Soldaev",
+      "bookmakers": []
+    },
+    {
+      "id": "ae3369ddd1b2e37355bf2a72d4d17575",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T16:35:00Z",
+      "home_team": "Lorenzo Parente",
+      "away_team": "Stiven Shehu",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Lorenzo Parente",
+              "price": 1.5
+            },
+            {
+              "name": "Stiven Shehu",
+              "price": 2.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33f7cab9c5e0aa576f3f5438db88b29a",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T17:25:00Z",
+      "home_team": "Ciaran Clarke",
+      "away_team": "Gocha Shainidze",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Ciaran Clarke",
+              "price": 2.2
+            },
+            {
+              "name": "Gocha Shainidze",
+              "price": 1.67
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a21aaebba9633ac4bf1bdd1c8d5ca4cb",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T18:00:00Z",
+      "home_team": "Dawid Kuczmarski",
+      "away_team": "Adam Niedźwiedź",
+      "bookmakers": []
+    },
+    {
+      "id": "58df3dad91451544adf0796c49a13371",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T18:00:00Z",
+      "home_team": "Kacper Sochacki",
+      "away_team": "Aleksander Winiarski",
+      "bookmakers": []
+    },
+    {
+      "id": "2544f485a1daec304300f03286b5c1fc",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T18:00:00Z",
+      "home_team": "Oleksii Polischuk",
+      "away_team": "Souheil Kaouchen",
+      "bookmakers": []
+    },
+    {
+      "id": "257113198ad1d25b323e47137c92116c",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T18:40:00Z",
+      "home_team": "Dean Garnett",
+      "away_team": "Bryce Meredith",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Bryce Meredith",
+              "price": 1.4
+            },
+            {
+              "name": "Dean Garnett",
+              "price": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f9a65e9f2ee3d14c581df8219ffff11",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T19:00:00Z",
+      "home_team": "Rafał Haratyk",
+      "away_team": "Andi Vrtacic",
+      "bookmakers": []
+    },
+    {
+      "id": "0da7456f9ea7eeb2bfda051d083571a4",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T19:15:00Z",
+      "home_team": "Tefan Vojcak",
+      "away_team": "Artur Szpilka",
+      "bookmakers": []
+    },
+    {
+      "id": "760ab3e83638664c01db29d8c585f7cc",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T19:30:00Z",
+      "home_team": "Baris Adiguzel",
+      "away_team": "Jack Shore",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Baris Adiguzel",
+              "price": 1.64
+            },
+            {
+              "name": "Jack Shore",
+              "price": 2.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2e60009d43c3aaf6da6c6ad46c42884",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T19:30:00Z",
+      "home_team": "Patryk Kaczmarczyk",
+      "away_team": "Josef Stummer",
+      "bookmakers": []
+    },
+    {
+      "id": "7d39b234b628dfa2dccfaac2ffe5ad2c",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T20:00:00Z",
+      "home_team": "Fabian Edwards",
+      "away_team": "Ilian Bouafia",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Fabian Edwards",
+              "price": 1.42
+            },
+            {
+              "name": "Ilian Bouafia",
+              "price": 2.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0edce718a38a5e23ab9e75e59813189",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T20:00:00Z",
+      "home_team": "Pawel Pawlak",
+      "away_team": "Piotr Kuberski",
+      "bookmakers": []
+    },
+    {
+      "id": "f8d29ade3d52ee1c0cf48810f2143ba7",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T20:15:00Z",
+      "home_team": "Oualy Tandia",
+      "away_team": "Alex Lohore",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Alex Lohore",
+              "price": 2.9
+            },
+            {
+              "name": "Oualy Tandia",
+              "price": 1.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "827c86031be3d3944d169edebacfaad0",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T20:30:00Z",
+      "home_team": "Abdoul Abdouraguimov",
+      "away_team": "Andreeas Binder",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Abdoul Abdouraguimov",
+              "price": 1.33
+            },
+            {
+              "name": "Andreeas Binder",
+              "price": 3.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d446ded0e7fcc5949045bfe7523bdeb0",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T20:45:00Z",
+      "home_team": "Boris Mbarga Atangana",
+      "away_team": "Bryan Battle",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Boris Mbarga Atangana",
+              "price": 1.45
+            },
+            {
+              "name": "Bryan Battle",
+              "price": 2.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c651ede38ef55a8585d8648b497e81de",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-19T21:00:00Z",
+      "home_team": "Taylor Lapilus",
+      "away_team": "Mitchell McKee",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Mitchell McKee",
+              "price": 2.8
+            },
+            {
+              "name": "Taylor Lapilus",
+              "price": 1.42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45c9d5c6e97b6408ef90d5ac2c199eaa",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-20T01:00:00Z",
+      "home_team": "Aljamain Sterling",
+      "away_team": "Juan Archuleta",
+      "bookmakers": []
+    },
+    {
+      "id": "50d2b349b01d9af066cf7db2e1c7db23",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-20T01:00:00Z",
+      "home_team": "Bo Nickal",
+      "away_team": "Yoel Romero",
+      "bookmakers": []
+    },
+    {
+      "id": "5dd58ad65a87803297caaf8ff5ae5f45",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-20T01:00:00Z",
+      "home_team": "Jimmie Rivera",
+      "away_team": "Raul Rosas Jr",
+      "bookmakers": []
+    },
+    {
+      "id": "ba78439332f8a522e11013a1be178a55",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2026-12-20T01:00:00Z",
+      "home_team": "Sean O'Malley",
+      "away_team": "Marlon Moraes",
+      "bookmakers": []
+    },
+    {
+      "id": "eda6e3b9d9b1bbf5672382761b9196bf",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-14T02:10:00Z",
-      "home_team": "Sacramento Kings",
-      "away_team": "New Orleans Pelicans",
+      "commence_time": "2026-12-20T01:10:00Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Chicago Bulls",
       "bookmakers": [
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-13T18:58:59Z",
+          "last_update": "2026-12-19T01:33:49Z",
           "outcomes": [
             {
-              "name": "New Orleans Pelicans",
-              "price": 1.53
+              "name": "Chicago Bulls",
+              "price": 3.15
             },
             {
-              "name": "Sacramento Kings",
-              "price": 2.59
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-13T19:01:00Z",
-          "outcomes": [
-            {
-              "name": "New Orleans Pelicans",
-              "price": 1.55
-            },
-            {
-              "name": "Sacramento Kings",
-              "price": 2.45
+              "name": "Dallas Mavericks",
+              "price": 1.39
             }
           ]
         }
@@ -262,13 +835,38 @@
       "bookmakers": []
     },
     {
+      "id": "086f668a953e33488ccbe3902b5d3abb",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2027-01-16T22:00:00Z",
+      "home_team": "Yair Rodriguez",
+      "away_team": "Steve Garcia Jr.",
+      "bookmakers": []
+    },
+    {
       "id": "b08c09e345517992e3b0c5aa60469267",
       "sport_key": "mma_mixed_martial_arts",
       "sport_title": "MMA",
       "commence_time": "2027-01-24T01:00:00Z",
       "home_team": "Gabriel Bonfim",
       "away_team": "Sean Brady",
-      "bookmakers": []
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Gabriel Bonfim",
+              "price": 1.64
+            },
+            {
+              "name": "Sean Brady",
+              "price": 2.3
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "17bcd84de1b1485471a9d682cfe279ed",
@@ -281,7 +879,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-13T02:53:27Z",
+          "last_update": "2026-12-19T01:34:02Z",
           "outcomes": [
             {
               "name": "Carlos Prates",
@@ -296,7 +894,7 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-13T02:55:12Z",
+          "last_update": "2026-12-19T01:34:02Z",
           "outcomes": [
             {
               "name": "Carlos Prates",
@@ -321,7 +919,7 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-13T02:53:27Z",
+          "last_update": "2026-12-19T01:34:02Z",
           "outcomes": [
             {
               "name": "Joshua Van",
@@ -336,15 +934,15 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-13T02:55:12Z",
+          "last_update": "2026-12-19T01:34:02Z",
           "outcomes": [
             {
               "name": "Joshua Van",
-              "price": 1.75
+              "price": 1.73
             },
             {
               "name": "Manel Kape",
-              "price": 2.1
+              "price": 2.15
             }
           ]
         }
@@ -369,6 +967,65 @@
       "bookmakers": []
     },
     {
+      "id": "7084603082546dd9dc34e2571d05bfe1",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2027-02-14T00:00:00Z",
+      "home_team": "Julianna Pena",
+      "away_team": "Cris Cyborg",
+      "bookmakers": []
+    },
+    {
+      "id": "65e56e150910d104b34928d07e487c69",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2027-02-21T04:30:00Z",
+      "home_team": "Jorge Masvidal",
+      "away_team": "Mike Perry",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Jorge Masvidal",
+              "price": 2.5
+            },
+            {
+              "name": "Mike Perry",
+              "price": 1.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "271c2f58a43ed251f362d1f456ee4864",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2027-02-21T05:00:00Z",
+      "home_team": "Sean Strickland",
+      "away_team": "Nassourdine Imavov",
+      "bookmakers": [
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-19T01:34:02Z",
+          "outcomes": [
+            {
+              "name": "Nassourdine Imavov",
+              "price": 2.15
+            },
+            {
+              "name": "Sean Strickland",
+              "price": 1.7
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "a07b585e39e3bdba3b3d2692e0552524",
       "sport_key": "mma_mixed_martial_arts",
       "sport_title": "MMA",
@@ -384,6 +1041,24 @@
       "commence_time": "2027-04-25T02:00:00Z",
       "home_team": "Islam Makhachev",
       "away_team": "Michael Morales",
+      "bookmakers": []
+    },
+    {
+      "id": "a8bb323b06b3b1512ad02b9618553f60",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2027-06-27T00:00:00Z",
+      "home_team": "Ciryl Gane",
+      "away_team": "Alex Pereira",
+      "bookmakers": []
+    },
+    {
+      "id": "e9415b5e0900005e9e06522e47f23aba",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2027-06-27T00:00:00Z",
+      "home_team": "Alex Pereira",
+      "away_team": "Josh Hokit",
       "bookmakers": []
     },
     {
@@ -492,6 +1167,24 @@
       "commence_time": "2027-12-02T03:00:00Z",
       "home_team": "Kayla Harrison",
       "away_team": "Joselyne Edwards",
+      "bookmakers": []
+    },
+    {
+      "id": "da9facc7d32071c5b55efb00b9e90069",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2028-06-02T02:00:00Z",
+      "home_team": "Justin Gaethje",
+      "away_team": "Diego Lopes",
+      "bookmakers": []
+    },
+    {
+      "id": "c8b1398222d65fa5a9eaf87c3e5f87eb",
+      "sport_key": "mma_mixed_martial_arts",
+      "sport_title": "MMA",
+      "commence_time": "2028-06-02T02:00:00Z",
+      "home_team": "Max Holloway",
+      "away_team": "Diego Lopes",
       "bookmakers": []
     },
     {
