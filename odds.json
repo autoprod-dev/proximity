@@ -7,7 +7,7 @@
     "ladbrokes_au",
     "sportsbet"
   ],
-  "updated": "2026-12-21T02:52:17Z",
+  "updated": "2026-12-22T01:00:02Z",
   "refresh_hours": 24,
   "refresh_schedule": "6am Sydney (Tier A daily, other sports weekly); 12pm NBA/MMA/tennis when the budget allows",
   "sports_requested": [
@@ -15,8 +15,8 @@
   ],
   "tennis_keys": [],
   "quota": {
-    "remaining": "399",
-    "used": "101",
+    "remaining": "398",
+    "used": "102",
     "credits_this_refresh": 1
   },
   "notes": {
@@ -32,136 +32,6 @@
   "errors": [],
   "events": [
     {
-      "id": "e58faf763286daa4529f08c169a0f70a",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-21T01:11:00Z",
-      "home_team": "Boston Celtics",
-      "away_team": "Detroit Pistons",
-      "bookmakers": [
-        {
-          "key": "sportsbet",
-          "title": "SportsBet",
-          "last_update": "2026-12-21T02:53:39Z",
-          "outcomes": [
-            {
-              "name": "Boston Celtics",
-              "price": 1.48
-            },
-            {
-              "name": "Detroit Pistons",
-              "price": 2.6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b1721a91fff98ad0e9ea93c9efdff72e",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-21T01:11:00Z",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "Golden State Warriors",
-      "bookmakers": [
-        {
-          "key": "sportsbet",
-          "title": "SportsBet",
-          "last_update": "2026-12-21T02:53:39Z",
-          "outcomes": [
-            {
-              "name": "Golden State Warriors",
-              "price": 1.08
-            },
-            {
-              "name": "Milwaukee Bucks",
-              "price": 7.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0f149fbe9cee55717a879f879613bbc2",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-21T03:10:00Z",
-      "home_team": "Los Angeles Clippers",
-      "away_team": "Indiana Pacers",
-      "bookmakers": [
-        {
-          "key": "sportsbet",
-          "title": "SportsBet",
-          "last_update": "2026-12-21T02:53:39Z",
-          "outcomes": [
-            {
-              "name": "Indiana Pacers",
-              "price": 1.53
-            },
-            {
-              "name": "Los Angeles Clippers",
-              "price": 2.59
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-21T02:53:18Z",
-          "outcomes": [
-            {
-              "name": "Indiana Pacers",
-              "price": 1.53
-            },
-            {
-              "name": "Los Angeles Clippers",
-              "price": 2.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dd9fa39a6ba8816678764ec93ef67b8b",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-22T00:10:00Z",
-      "home_team": "Charlotte Hornets",
-      "away_team": "Philadelphia 76ers",
-      "bookmakers": [
-        {
-          "key": "sportsbet",
-          "title": "SportsBet",
-          "last_update": "2026-12-21T02:53:39Z",
-          "outcomes": [
-            {
-              "name": "Charlotte Hornets",
-              "price": 1.94
-            },
-            {
-              "name": "Philadelphia 76ers",
-              "price": 1.9
-            }
-          ]
-        },
-        {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-21T02:53:18Z",
-          "outcomes": [
-            {
-              "name": "Charlotte Hornets",
-              "price": 1.94
-            },
-            {
-              "name": "Philadelphia 76ers",
-              "price": 1.88
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f8ea204f50d5bb3fef7bea4eed6acd37",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
@@ -172,30 +42,90 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-21T02:53:39Z",
+          "last_update": "2026-12-22T01:00:04Z",
           "outcomes": [
             {
               "name": "Cleveland Cavaliers",
-              "price": 1.77
+              "price": 1.35
             },
             {
               "name": "New York Knicks",
-              "price": 2.1
+              "price": 3.1
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "cb8922b3ac0e004b0dbf29e5bf98509e",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-22T00:10:00Z",
+      "home_team": "Orlando Magic",
+      "away_team": "Sacramento Kings",
+      "bookmakers": [
         {
-          "key": "ladbrokes_au",
-          "title": "Ladbrokes",
-          "last_update": "2026-12-21T02:53:18Z",
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-22T01:00:04Z",
           "outcomes": [
             {
-              "name": "Cleveland Cavaliers",
-              "price": 1.73
+              "name": "Orlando Magic",
+              "price": 1.0
             },
             {
-              "name": "New York Knicks",
-              "price": 2.1
+              "name": "Sacramento Kings",
+              "price": 41.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd9fa39a6ba8816678764ec93ef67b8b",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-22T00:11:00Z",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Philadelphia 76ers",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-22T01:00:04Z",
+          "outcomes": [
+            {
+              "name": "Charlotte Hornets",
+              "price": 2.5
+            },
+            {
+              "name": "Philadelphia 76ers",
+              "price": 1.51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5cfb7d965de425be6f221c01d4fd4d36",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-22T00:40:00Z",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Portland Trail Blazers",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-22T01:00:04Z",
+          "outcomes": [
+            {
+              "name": "Brooklyn Nets",
+              "price": 3.05
+            },
+            {
+              "name": "Portland Trail Blazers",
+              "price": 1.36
             }
           ]
         }
@@ -205,22 +135,102 @@
       "id": "1e66036661055475504803371bc82ec3",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-22T00:40:00Z",
+      "commence_time": "2026-12-22T00:42:00Z",
       "home_team": "Miami Heat",
       "away_team": "Chicago Bulls",
       "bookmakers": [
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-21T02:53:39Z",
+          "last_update": "2026-12-22T01:00:04Z",
           "outcomes": [
             {
               "name": "Chicago Bulls",
-              "price": 3.75
+              "price": 4.4
             },
             {
               "name": "Miami Heat",
-              "price": 1.29
+              "price": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a32e711737a0a8e2e2e1882a3d375b9",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-22T01:10:00Z",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Memphis Grizzlies",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-22T01:00:04Z",
+          "outcomes": [
+            {
+              "name": "Memphis Grizzlies",
+              "price": 1.59
+            },
+            {
+              "name": "New Orleans Pelicans",
+              "price": 2.42
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-22T01:00:19Z",
+          "outcomes": [
+            {
+              "name": "Memphis Grizzlies",
+              "price": 1.6
+            },
+            {
+              "name": "New Orleans Pelicans",
+              "price": 2.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed4c5282f50add2243a234ceedcd6f90",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-22T01:10:00Z",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Milwaukee Bucks",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-22T01:00:04Z",
+          "outcomes": [
+            {
+              "name": "Milwaukee Bucks",
+              "price": 5.6
+            },
+            {
+              "name": "San Antonio Spurs",
+              "price": 1.16
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-22T01:00:19Z",
+          "outcomes": [
+            {
+              "name": "Milwaukee Bucks",
+              "price": 5.0
+            },
+            {
+              "name": "San Antonio Spurs",
+              "price": 1.17
             }
           ]
         }
@@ -237,15 +247,110 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-21T02:53:39Z",
+          "last_update": "2026-12-22T01:00:04Z",
           "outcomes": [
             {
               "name": "Minnesota Timberwolves",
-              "price": 1.28
+              "price": 1.29
             },
             {
               "name": "Phoenix Suns",
-              "price": 3.85
+              "price": 3.75
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-22T01:00:19Z",
+          "outcomes": [
+            {
+              "name": "Minnesota Timberwolves",
+              "price": 1.33
+            },
+            {
+              "name": "Phoenix Suns",
+              "price": 3.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "483be8704eeb3002663fd426b539bc84",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-22T03:10:00Z",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Indiana Pacers",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-22T01:00:04Z",
+          "outcomes": [
+            {
+              "name": "Indiana Pacers",
+              "price": 4.25
+            },
+            {
+              "name": "Los Angeles Lakers",
+              "price": 1.24
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-22T01:00:19Z",
+          "outcomes": [
+            {
+              "name": "Indiana Pacers",
+              "price": 3.9
+            },
+            {
+              "name": "Los Angeles Lakers",
+              "price": 1.26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9536629c7d2edf902f2dd7eac0729c35",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-22T03:40:00Z",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Denver Nuggets",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2026-12-22T01:00:04Z",
+          "outcomes": [
+            {
+              "name": "Denver Nuggets",
+              "price": 1.21
+            },
+            {
+              "name": "Los Angeles Clippers",
+              "price": 4.65
+            }
+          ]
+        },
+        {
+          "key": "ladbrokes_au",
+          "title": "Ladbrokes",
+          "last_update": "2026-12-22T01:00:19Z",
+          "outcomes": [
+            {
+              "name": "Denver Nuggets",
+              "price": 1.22
+            },
+            {
+              "name": "Los Angeles Clippers",
+              "price": 4.25
             }
           ]
         }
