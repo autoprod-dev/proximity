@@ -2,8 +2,8 @@
   "ok": true,
   "version": "9.1",
   "threshold": 0.9,
-  "updated": "2026-12-23T01:06:55Z",
-  "odds_updated": "2026-12-23T01:05:38Z",
+  "updated": "2026-12-24T01:01:23Z",
+  "odds_updated": "2026-12-24T01:00:01Z",
   "method": "Start from the no-vig (margin-removed) average of the bookmakers in the live AU odds file. Adjust only when a cited public source supports the change. If a factor cannot be checked, it is marked unavailable and is not allowed to raise confidence. Weather comes from Open-Meteo; injuries, recent form and rest come from ESPN's public site API where the sport is covered.",
   "disclaimer": "Probabilities are estimates, not guarantees. Short-odds favourites around 90% pay little, so a single upset wipes out several wins.",
   "sources": [
@@ -25,106 +25,36 @@
     }
   ],
   "count_flagged": 0,
-  "count_researched": 21,
+  "count_researched": 17,
   "flagged": [],
   "candidates": [
     {
-      "id": "69f628aec5d6e8c8d01f3ed078188c6e",
+      "id": "a215e7359254ae74596ad8c6867202ab",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "Boston Celtics",
-      "away_team": "Portland Trail Blazers",
-      "winner": "Boston Celtics",
-      "winner_side": "home",
-      "p": 0.7947,
-      "market_p": 0.7747,
-      "delta": 0.02,
-      "ladbrokes_odds": 1.24,
-      "flagged": false,
-      "reasons": [
-        {
-          "factor": "market",
-          "text": "No-vig market chance for Boston Celtics is 77.5% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.24 on Boston Celtics. This is the starting figure.",
-          "url": "https://the-odds-api.com/",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "injuries",
-          "text": "Boston Celtics listed but not clearly out: Neemias Queta (Day-To-Day). Portland Trail Blazers absences: Damian Lillard (Out), Vit Krejci (Out), Shaedon Sharpe (Out). Source: ESPN injury report.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": 0.02,
-          "available": true
-        },
-        {
-          "factor": "weather",
-          "text": "This is an indoor sport, so weather is not applied.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "form",
-          "text": "Boston Celtics recent (loaded games): WWWWW Portland Trail Blazers recent (loaded games): LLWWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "rest",
-          "text": "Boston Celtics last played 3 days earlier; Portland Trail Blazers last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "head_to_head",
-          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": false
-        },
-        {
-          "factor": "venue",
-          "text": "Listed venue: TD Garden (Boston Celtics at home). Home advantage is already in the market odds, so it is not added again.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        }
-      ],
-      "venue": "TD Garden",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
-      "deep": true
-    },
-    {
-      "id": "b1e9a52f3e419403923222a22a6927ad",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "Brooklyn Nets",
-      "away_team": "San Antonio Spurs",
-      "winner": "San Antonio Spurs",
+      "commence_time": "2026-12-24T01:10:00Z",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Minnesota Timberwolves",
+      "winner": "Minnesota Timberwolves",
       "winner_side": "away",
-      "p": 0.7756,
-      "market_p": 0.8116,
-      "delta": -0.036,
-      "ladbrokes_odds": 1.18,
+      "p": 0.7633,
+      "market_p": 0.8033,
+      "delta": -0.04,
+      "ladbrokes_odds": 1.2,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for San Antonio Spurs is 81.2% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.18 on San Antonio Spurs. This is the starting figure.",
+          "text": "No-vig market chance for Minnesota Timberwolves is 80.3% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.20 on Minnesota Timberwolves. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "San Antonio Spurs absences: Jayden Quaintance (Out), De'Aaron Fox (Out), Keldon Johnson (Out). Brooklyn Nets absences: Nolan Traore (Out). Source: ESPN injury report.",
+          "text": "Minnesota Timberwolves absences: Terrence Shannon Jr. (Out), Anthony Edwards (Out), Donte DiVincenzo (Out), Joan Beringer (Out). Milwaukee Bucks absences: Nate Ament (Out), Tyler Herro (Out), Caris LeVert (Out), Jaime Jaquez Jr. (Out) and 1 more. Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.036,
+          "effect": -0.04,
           "available": true
         },
         {
@@ -136,14 +66,14 @@
         },
         {
           "factor": "form",
-          "text": "San Antonio Spurs recent (loaded games): WWLWW Brooklyn Nets recent (loaded games): WLLWW Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "text": "Minnesota Timberwolves recent (loaded games): WWLLL Milwaukee Bucks recent (loaded games): LLLLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "rest",
-          "text": "San Antonio Spurs last played 2 days earlier; Brooklyn Nets last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "text": "Minnesota Timberwolves last played 2 days earlier; Milwaukee Bucks last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
@@ -157,15 +87,15 @@
         },
         {
           "factor": "venue",
-          "text": "Listed venue: Barclays Center (Brooklyn Nets at home). Home advantage is already in the market odds, so it is not added again.",
+          "text": "Listed venue: Fiserv Forum (Milwaukee Bucks at home). Home advantage is already in the market odds, so it is not added again.",
           "url": null,
           "effect": 0.0,
           "available": true
         }
       ],
-      "venue": "Barclays Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "venue": "Fiserv Forum",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -177,24 +107,24 @@
       "away_team": "Philadelphia 76ers",
       "winner": "Los Angeles Lakers",
       "winner_side": "home",
-      "p": 0.6976,
-      "market_p": 0.7096,
-      "delta": -0.012,
-      "ladbrokes_odds": 1.35,
+      "p": 0.7216,
+      "market_p": 0.7016,
+      "delta": 0.02,
+      "ladbrokes_odds": 1.36,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Los Angeles Lakers is 71.0% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.35 on Los Angeles Lakers. This is the starting figure.",
+          "text": "No-vig market chance for Los Angeles Lakers is 70.2% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.36 on Los Angeles Lakers. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Los Angeles Lakers absences: Adou Thiero (Day-To-Day). Philadelphia 76ers absences: LeBron James (Out), Joel Embiid (Out), Ariel Hukporti (Out). Source: ESPN injury report.",
+          "text": "Los Angeles Lakers listed but not clearly out: Adou Thiero (Day-To-Day). Philadelphia 76ers absences: LeBron James (Out), Joel Embiid (Out), Ariel Hukporti (Out). Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.012,
+          "effect": 0.02,
           "available": true
         },
         {
@@ -234,8 +164,8 @@
         }
       ],
       "venue": "Crypto.com Arena",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -247,24 +177,24 @@
       "away_team": "Miami Heat",
       "winner": "Boston Celtics",
       "winner_side": "home",
-      "p": 0.6608,
-      "market_p": 0.6608,
-      "delta": 0.0,
+      "p": 0.6504,
+      "market_p": 0.6624,
+      "delta": -0.012,
       "ladbrokes_odds": 1.44,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Boston Celtics is 66.1% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.44 on Boston Celtics. This is the starting figure.",
+          "text": "No-vig market chance for Boston Celtics is 66.2% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.44 on Boston Celtics. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Boston Celtics listed but not clearly out: Neemias Queta (Day-To-Day). No current listed absence for Miami Heat. Source: ESPN injury report.",
+          "text": "Boston Celtics absences: Amari Williams (Out). No current listed absence for Miami Heat. Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": 0.0,
+          "effect": -0.012,
           "available": true
         },
         {
@@ -304,37 +234,37 @@
         }
       ],
       "venue": "TD Garden",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
-      "id": "f280078e36ae003a2ac61fc8b38f3855",
+      "id": "7ad4333a30fe80a84de777d5dd36bf15",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "Philadelphia 76ers",
-      "away_team": "Houston Rockets",
-      "winner": "Houston Rockets",
+      "commence_time": "2026-12-24T03:10:00Z",
+      "home_team": "Sacramento Kings",
+      "away_team": "Dallas Mavericks",
+      "winner": "Dallas Mavericks",
       "winner_side": "away",
-      "p": 0.6273,
-      "market_p": 0.6393,
-      "delta": -0.012,
-      "ladbrokes_odds": 1.5,
+      "p": 0.6461,
+      "market_p": 0.6961,
+      "delta": -0.05,
+      "ladbrokes_odds": 1.38,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Houston Rockets is 63.9% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.50 on Houston Rockets. This is the starting figure.",
+          "text": "No-vig market chance for Dallas Mavericks is 69.6% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.38 on Dallas Mavericks. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Houston Rockets absences: Jabari Smith Jr. (Out). Philadelphia 76ers absences: LeBron James (Out), Joel Embiid (Out), Ariel Hukporti (Out). Source: ESPN injury report.",
+          "text": "Dallas Mavericks absences: Tobi Lawal (Out), Tarik Biberovic (Out), Jett Howard (Out), Kyrie Irving (Out) and 2 more. Sacramento Kings absences: Leaky Black (Out), Keegan Murray (Out), Ben Simmons (Out). Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.012,
+          "effect": -0.04,
           "available": true
         },
         {
@@ -346,14 +276,84 @@
         },
         {
           "factor": "form",
-          "text": "Houston Rockets recent (loaded games): LLWWL Philadelphia 76ers recent (loaded games): LLWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "text": "Dallas Mavericks recent (loaded games): WWLWW Sacramento Kings recent (loaded games): LLWLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "rest",
-          "text": "Houston Rockets last played 4 days earlier; Philadelphia 76ers last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "text": "Dallas Mavericks last played 1 day earlier; (Dallas Mavericks on a back-to-back); Sacramento Kings last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": -0.01,
+          "available": true
+        },
+        {
+          "factor": "head_to_head",
+          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": 0.0,
+          "available": false
+        },
+        {
+          "factor": "venue",
+          "text": "Listed venue: Golden 1 Center (Sacramento Kings at home). Home advantage is already in the market odds, so it is not added again.",
+          "url": null,
+          "effect": 0.0,
+          "available": true
+        }
+      ],
+      "venue": "Golden 1 Center",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
+      "deep": true
+    },
+    {
+      "id": "f566c9b3cf70295263ff224411c34bfb",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-24T01:10:00Z",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Toronto Raptors",
+      "winner": "Memphis Grizzlies",
+      "winner_side": "home",
+      "p": 0.6308,
+      "market_p": 0.6708,
+      "delta": -0.04,
+      "ladbrokes_odds": 1.44,
+      "flagged": false,
+      "reasons": [
+        {
+          "factor": "market",
+          "text": "No-vig market chance for Memphis Grizzlies is 67.1% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.44 on Memphis Grizzlies. This is the starting figure.",
+          "url": "https://the-odds-api.com/",
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "injuries",
+          "text": "Memphis Grizzlies absences: Quinten Post (Out), Karim Lopez (Out), Ty Jerome (Out), GG Jackson (Out) and 1 more. Toronto Raptors absences: Jamison Battle (Out), Jakob Poeltl (Out), Trayce Jackson-Davis (Out), Scottie Barnes (Out) and 1 more. Source: ESPN injury report.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+          "effect": -0.04,
+          "available": true
+        },
+        {
+          "factor": "weather",
+          "text": "This is an indoor sport, so weather is not applied.",
+          "url": null,
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "form",
+          "text": "Memphis Grizzlies recent (loaded games): WWLLW Toronto Raptors recent (loaded games): LLWWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "rest",
+          "text": "Memphis Grizzlies last played 2 days earlier; Toronto Raptors last played 1 day earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
@@ -367,15 +367,15 @@
         },
         {
           "factor": "venue",
-          "text": "Listed venue: Xfinity Mobile Arena (Philadelphia 76ers at home). Home advantage is already in the market odds, so it is not added again.",
+          "text": "Listed venue: FedExForum (Memphis Grizzlies at home). Home advantage is already in the market odds, so it is not added again.",
           "url": null,
           "effect": 0.0,
           "available": true
         }
       ],
-      "venue": "Xfinity Mobile Arena",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "venue": "FedExForum",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -444,152 +444,12 @@
         }
       ],
       "venue": null,
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": false
     }
   ],
   "events": [
-    {
-      "id": "69f628aec5d6e8c8d01f3ed078188c6e",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "Boston Celtics",
-      "away_team": "Portland Trail Blazers",
-      "winner": "Boston Celtics",
-      "winner_side": "home",
-      "p": 0.7947,
-      "market_p": 0.7747,
-      "delta": 0.02,
-      "ladbrokes_odds": 1.24,
-      "flagged": false,
-      "reasons": [
-        {
-          "factor": "market",
-          "text": "No-vig market chance for Boston Celtics is 77.5% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.24 on Boston Celtics. This is the starting figure.",
-          "url": "https://the-odds-api.com/",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "injuries",
-          "text": "Boston Celtics listed but not clearly out: Neemias Queta (Day-To-Day). Portland Trail Blazers absences: Damian Lillard (Out), Vit Krejci (Out), Shaedon Sharpe (Out). Source: ESPN injury report.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": 0.02,
-          "available": true
-        },
-        {
-          "factor": "weather",
-          "text": "This is an indoor sport, so weather is not applied.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "form",
-          "text": "Boston Celtics recent (loaded games): WWWWW Portland Trail Blazers recent (loaded games): LLWWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "rest",
-          "text": "Boston Celtics last played 3 days earlier; Portland Trail Blazers last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "head_to_head",
-          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": false
-        },
-        {
-          "factor": "venue",
-          "text": "Listed venue: TD Garden (Boston Celtics at home). Home advantage is already in the market odds, so it is not added again.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        }
-      ],
-      "venue": "TD Garden",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
-      "deep": true
-    },
-    {
-      "id": "b1e9a52f3e419403923222a22a6927ad",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "Brooklyn Nets",
-      "away_team": "San Antonio Spurs",
-      "winner": "San Antonio Spurs",
-      "winner_side": "away",
-      "p": 0.7756,
-      "market_p": 0.8116,
-      "delta": -0.036,
-      "ladbrokes_odds": 1.18,
-      "flagged": false,
-      "reasons": [
-        {
-          "factor": "market",
-          "text": "No-vig market chance for San Antonio Spurs is 81.2% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.18 on San Antonio Spurs. This is the starting figure.",
-          "url": "https://the-odds-api.com/",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "injuries",
-          "text": "San Antonio Spurs absences: Jayden Quaintance (Out), De'Aaron Fox (Out), Keldon Johnson (Out). Brooklyn Nets absences: Nolan Traore (Out). Source: ESPN injury report.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.036,
-          "available": true
-        },
-        {
-          "factor": "weather",
-          "text": "This is an indoor sport, so weather is not applied.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "form",
-          "text": "San Antonio Spurs recent (loaded games): WWLWW Brooklyn Nets recent (loaded games): WLLWW Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "rest",
-          "text": "San Antonio Spurs last played 2 days earlier; Brooklyn Nets last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "head_to_head",
-          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": false
-        },
-        {
-          "factor": "venue",
-          "text": "Listed venue: Barclays Center (Brooklyn Nets at home). Home advantage is already in the market odds, so it is not added again.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        }
-      ],
-      "venue": "Barclays Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
-      "deep": true
-    },
     {
       "id": "a215e7359254ae74596ad8c6867202ab",
       "sport_key": "basketball_nba",
@@ -599,24 +459,24 @@
       "away_team": "Minnesota Timberwolves",
       "winner": "Minnesota Timberwolves",
       "winner_side": "away",
-      "p": 0.764,
-      "market_p": 0.8,
-      "delta": -0.036,
-      "ladbrokes_odds": null,
+      "p": 0.7633,
+      "market_p": 0.8033,
+      "delta": -0.04,
+      "ladbrokes_odds": 1.2,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Minnesota Timberwolves is 80.0% (average of 1 book: SportsBet). No Ladbrokes price is in this feed. This is the starting figure.",
+          "text": "No-vig market chance for Minnesota Timberwolves is 80.3% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.20 on Minnesota Timberwolves. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Minnesota Timberwolves absences: Anthony Edwards (Out), Donte DiVincenzo (Out), Joan Beringer (Out). Milwaukee Bucks absences: Tyler Herro (Out), Caris LeVert (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out). Source: ESPN injury report.",
+          "text": "Minnesota Timberwolves absences: Terrence Shannon Jr. (Out), Anthony Edwards (Out), Donte DiVincenzo (Out), Joan Beringer (Out). Milwaukee Bucks absences: Nate Ament (Out), Tyler Herro (Out), Caris LeVert (Out), Jaime Jaquez Jr. (Out) and 1 more. Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.036,
+          "effect": -0.04,
           "available": true
         },
         {
@@ -656,78 +516,8 @@
         }
       ],
       "venue": "Fiserv Forum",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
-      "deep": true
-    },
-    {
-      "id": "affeb76a197c29ca2f630ff87615cc1b",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "Miami Heat",
-      "away_team": "Chicago Bulls",
-      "winner": "Miami Heat",
-      "winner_side": "home",
-      "p": 0.7585,
-      "market_p": 0.7505,
-      "delta": 0.008,
-      "ladbrokes_odds": null,
-      "flagged": false,
-      "reasons": [
-        {
-          "factor": "market",
-          "text": "No-vig market chance for Miami Heat is 75.0% (average of 1 book: SportsBet). No Ladbrokes price is in this feed. This is the starting figure.",
-          "url": "https://the-odds-api.com/",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "injuries",
-          "text": "No current listed absence for Miami Heat. Chicago Bulls absences: Jalen Smith (Out). Source: ESPN injury report.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": 0.008,
-          "available": true
-        },
-        {
-          "factor": "weather",
-          "text": "This is an indoor sport, so weather is not applied.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "form",
-          "text": "Miami Heat recent (loaded games): WLWWW Chicago Bulls recent (loaded games): LWWLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "rest",
-          "text": "Miami Heat last played 2 days earlier; Chicago Bulls last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "head_to_head",
-          "text": "Recent loaded meetings: Miami Heat at Chicago Bulls; Chicago Bulls at Miami Heat. Not used to raise confidence (already priced).",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "venue",
-          "text": "Listed venue: Kaseya Center (Miami Heat at home). Home advantage is already in the market odds, so it is not added again.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        }
-      ],
-      "venue": "Kaseya Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -739,24 +529,24 @@
       "away_team": "Philadelphia 76ers",
       "winner": "Los Angeles Lakers",
       "winner_side": "home",
-      "p": 0.6976,
-      "market_p": 0.7096,
-      "delta": -0.012,
-      "ladbrokes_odds": 1.35,
+      "p": 0.7216,
+      "market_p": 0.7016,
+      "delta": 0.02,
+      "ladbrokes_odds": 1.36,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Los Angeles Lakers is 71.0% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.35 on Los Angeles Lakers. This is the starting figure.",
+          "text": "No-vig market chance for Los Angeles Lakers is 70.2% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.36 on Los Angeles Lakers. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Los Angeles Lakers absences: Adou Thiero (Day-To-Day). Philadelphia 76ers absences: LeBron James (Out), Joel Embiid (Out), Ariel Hukporti (Out). Source: ESPN injury report.",
+          "text": "Los Angeles Lakers listed but not clearly out: Adou Thiero (Day-To-Day). Philadelphia 76ers absences: LeBron James (Out), Joel Embiid (Out), Ariel Hukporti (Out). Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.012,
+          "effect": 0.02,
           "available": true
         },
         {
@@ -796,78 +586,8 @@
         }
       ],
       "venue": "Crypto.com Arena",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
-      "deep": true
-    },
-    {
-      "id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "New York Knicks",
-      "away_team": "Utah Jazz",
-      "winner": "New York Knicks",
-      "winner_side": "home",
-      "p": 0.6767,
-      "market_p": 0.7167,
-      "delta": -0.04,
-      "ladbrokes_odds": null,
-      "flagged": false,
-      "reasons": [
-        {
-          "factor": "market",
-          "text": "No-vig market chance for New York Knicks is 71.7% (average of 1 book: SportsBet). No Ladbrokes price is in this feed. This is the starting figure.",
-          "url": "https://the-odds-api.com/",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "injuries",
-          "text": "New York Knicks absences: Miles McBride (Out), Landry Shamet (Out), Mohamed Diawara (Out), Jordan Clarkson (Out). Utah Jazz absences: Josh Green (Out), Darryn Peterson (Out). Source: ESPN injury report.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.04,
-          "available": true
-        },
-        {
-          "factor": "weather",
-          "text": "This is an indoor sport, so weather is not applied.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "form",
-          "text": "New York Knicks recent (loaded games): LWWLL Utah Jazz recent (loaded games): LLLLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "rest",
-          "text": "New York Knicks last played 2 days earlier; Utah Jazz last played 4 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "head_to_head",
-          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": false
-        },
-        {
-          "factor": "venue",
-          "text": "Listed venue: Madison Square Garden (New York Knicks at home). Home advantage is already in the market odds, so it is not added again.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        }
-      ],
-      "venue": "Madison Square Garden",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -879,24 +599,24 @@
       "away_team": "Miami Heat",
       "winner": "Boston Celtics",
       "winner_side": "home",
-      "p": 0.6608,
-      "market_p": 0.6608,
-      "delta": 0.0,
+      "p": 0.6504,
+      "market_p": 0.6624,
+      "delta": -0.012,
       "ladbrokes_odds": 1.44,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Boston Celtics is 66.1% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.44 on Boston Celtics. This is the starting figure.",
+          "text": "No-vig market chance for Boston Celtics is 66.2% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.44 on Boston Celtics. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Boston Celtics listed but not clearly out: Neemias Queta (Day-To-Day). No current listed absence for Miami Heat. Source: ESPN injury report.",
+          "text": "Boston Celtics absences: Amari Williams (Out). No current listed absence for Miami Heat. Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": 0.0,
+          "effect": -0.012,
           "available": true
         },
         {
@@ -936,37 +656,37 @@
         }
       ],
       "venue": "TD Garden",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
-      "id": "f280078e36ae003a2ac61fc8b38f3855",
+      "id": "7ad4333a30fe80a84de777d5dd36bf15",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "home_team": "Philadelphia 76ers",
-      "away_team": "Houston Rockets",
-      "winner": "Houston Rockets",
+      "commence_time": "2026-12-24T03:10:00Z",
+      "home_team": "Sacramento Kings",
+      "away_team": "Dallas Mavericks",
+      "winner": "Dallas Mavericks",
       "winner_side": "away",
-      "p": 0.6273,
-      "market_p": 0.6393,
-      "delta": -0.012,
-      "ladbrokes_odds": 1.5,
+      "p": 0.6461,
+      "market_p": 0.6961,
+      "delta": -0.05,
+      "ladbrokes_odds": 1.38,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Houston Rockets is 63.9% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.50 on Houston Rockets. This is the starting figure.",
+          "text": "No-vig market chance for Dallas Mavericks is 69.6% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.38 on Dallas Mavericks. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Houston Rockets absences: Jabari Smith Jr. (Out). Philadelphia 76ers absences: LeBron James (Out), Joel Embiid (Out), Ariel Hukporti (Out). Source: ESPN injury report.",
+          "text": "Dallas Mavericks absences: Tobi Lawal (Out), Tarik Biberovic (Out), Jett Howard (Out), Kyrie Irving (Out) and 2 more. Sacramento Kings absences: Leaky Black (Out), Keegan Murray (Out), Ben Simmons (Out). Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.012,
+          "effect": -0.04,
           "available": true
         },
         {
@@ -978,14 +698,84 @@
         },
         {
           "factor": "form",
-          "text": "Houston Rockets recent (loaded games): LLWWL Philadelphia 76ers recent (loaded games): LLWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "text": "Dallas Mavericks recent (loaded games): WWLWW Sacramento Kings recent (loaded games): LLWLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "rest",
-          "text": "Houston Rockets last played 4 days earlier; Philadelphia 76ers last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "text": "Dallas Mavericks last played 1 day earlier; (Dallas Mavericks on a back-to-back); Sacramento Kings last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": -0.01,
+          "available": true
+        },
+        {
+          "factor": "head_to_head",
+          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": 0.0,
+          "available": false
+        },
+        {
+          "factor": "venue",
+          "text": "Listed venue: Golden 1 Center (Sacramento Kings at home). Home advantage is already in the market odds, so it is not added again.",
+          "url": null,
+          "effect": 0.0,
+          "available": true
+        }
+      ],
+      "venue": "Golden 1 Center",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
+      "deep": true
+    },
+    {
+      "id": "f566c9b3cf70295263ff224411c34bfb",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-24T01:10:00Z",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Toronto Raptors",
+      "winner": "Memphis Grizzlies",
+      "winner_side": "home",
+      "p": 0.6308,
+      "market_p": 0.6708,
+      "delta": -0.04,
+      "ladbrokes_odds": 1.44,
+      "flagged": false,
+      "reasons": [
+        {
+          "factor": "market",
+          "text": "No-vig market chance for Memphis Grizzlies is 67.1% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.44 on Memphis Grizzlies. This is the starting figure.",
+          "url": "https://the-odds-api.com/",
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "injuries",
+          "text": "Memphis Grizzlies absences: Quinten Post (Out), Karim Lopez (Out), Ty Jerome (Out), GG Jackson (Out) and 1 more. Toronto Raptors absences: Jamison Battle (Out), Jakob Poeltl (Out), Trayce Jackson-Davis (Out), Scottie Barnes (Out) and 1 more. Source: ESPN injury report.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+          "effect": -0.04,
+          "available": true
+        },
+        {
+          "factor": "weather",
+          "text": "This is an indoor sport, so weather is not applied.",
+          "url": null,
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "form",
+          "text": "Memphis Grizzlies recent (loaded games): WWLLW Toronto Raptors recent (loaded games): LLWWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "rest",
+          "text": "Memphis Grizzlies last played 2 days earlier; Toronto Raptors last played 1 day earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
@@ -999,15 +789,15 @@
         },
         {
           "factor": "venue",
-          "text": "Listed venue: Xfinity Mobile Arena (Philadelphia 76ers at home). Home advantage is already in the market odds, so it is not added again.",
+          "text": "Listed venue: FedExForum (Memphis Grizzlies at home). Home advantage is already in the market odds, so it is not added again.",
           "url": null,
           "effect": 0.0,
           "available": true
         }
       ],
-      "venue": "Xfinity Mobile Arena",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "venue": "FedExForum",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -1076,8 +866,8 @@
         }
       ],
       "venue": null,
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": false
     },
     {
@@ -1146,8 +936,8 @@
         }
       ],
       "venue": null,
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": false
     },
     {
@@ -1159,24 +949,24 @@
       "away_team": "Denver Nuggets",
       "winner": "Los Angeles Lakers",
       "winner_side": "home",
-      "p": 0.5877,
-      "market_p": 0.5997,
-      "delta": -0.012,
-      "ladbrokes_odds": 1.6,
+      "p": 0.5966,
+      "market_p": 0.5886,
+      "delta": 0.008,
+      "ladbrokes_odds": 1.62,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Los Angeles Lakers is 60.0% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.60 on Los Angeles Lakers. This is the starting figure.",
+          "text": "No-vig market chance for Los Angeles Lakers is 58.9% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.62 on Los Angeles Lakers. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Los Angeles Lakers absences: Adou Thiero (Day-To-Day). Denver Nuggets absences: Trevon Brazile (Day-To-Day). Source: ESPN injury report.",
+          "text": "Los Angeles Lakers listed but not clearly out: Adou Thiero (Day-To-Day). Denver Nuggets absences: Trevon Brazile (Out). Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.012,
+          "effect": 0.008,
           "available": true
         },
         {
@@ -1216,8 +1006,8 @@
         }
       ],
       "venue": "Crypto.com Arena",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -1286,37 +1076,37 @@
         }
       ],
       "venue": null,
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": false
     },
     {
-      "id": "a6555e8b7252dfb32f1817fc8c59ad83",
+      "id": "869555c0d043b4f1e82dd6bba2a02ee4",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-25T17:00:00Z",
-      "home_team": "New York Knicks",
-      "away_team": "San Antonio Spurs",
-      "winner": "San Antonio Spurs",
+      "commence_time": "2026-12-24T03:40:00Z",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Golden State Warriors",
+      "winner": "Golden State Warriors",
       "winner_side": "away",
-      "p": 0.56,
-      "market_p": 0.596,
-      "delta": -0.036,
-      "ladbrokes_odds": 1.62,
+      "p": 0.573,
+      "market_p": 0.623,
+      "delta": -0.05,
+      "ladbrokes_odds": 1.55,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for San Antonio Spurs is 59.6% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.62 on San Antonio Spurs. This is the starting figure.",
+          "text": "No-vig market chance for Golden State Warriors is 62.3% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.55 on Golden State Warriors. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "San Antonio Spurs absences: Jayden Quaintance (Out), De'Aaron Fox (Out), Keldon Johnson (Out). New York Knicks absences: Miles McBride (Out), Landry Shamet (Out), Mohamed Diawara (Out), Jordan Clarkson (Out). Source: ESPN injury report.",
+          "text": "Golden State Warriors absences: De'Anthony Melton (Out), Draymond Green (Out), Moses Moody (Out), Jimmy Butler III (Out) and 1 more. No current listed absence for Los Angeles Clippers. Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.036,
+          "effect": -0.04,
           "available": true
         },
         {
@@ -1328,14 +1118,84 @@
         },
         {
           "factor": "form",
-          "text": "San Antonio Spurs recent (loaded games): WWLWW New York Knicks recent (loaded games): LWWLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "text": "Golden State Warriors recent (loaded games): LLLWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "rest",
-          "text": "San Antonio Spurs last played 3 days earlier; New York Knicks last played 3 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "text": "Golden State Warriors last played 1 day earlier; (Golden State Warriors on a back-to-back). Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": -0.01,
+          "available": true
+        },
+        {
+          "factor": "head_to_head",
+          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": 0.0,
+          "available": false
+        },
+        {
+          "factor": "venue",
+          "text": "Listed venue: Intuit Dome (Los Angeles Clippers at home). Home advantage is already in the market odds, so it is not added again.",
+          "url": null,
+          "effect": 0.0,
+          "available": true
+        }
+      ],
+      "venue": "Intuit Dome",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
+      "deep": true
+    },
+    {
+      "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-26T01:00:00Z",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Oklahoma City Thunder",
+      "winner": "Minnesota Timberwolves",
+      "winner_side": "home",
+      "p": 0.5592,
+      "market_p": 0.5992,
+      "delta": -0.04,
+      "ladbrokes_odds": 1.6,
+      "flagged": false,
+      "reasons": [
+        {
+          "factor": "market",
+          "text": "No-vig market chance for Minnesota Timberwolves is 59.9% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.60 on Minnesota Timberwolves. This is the starting figure.",
+          "url": "https://the-odds-api.com/",
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "injuries",
+          "text": "Minnesota Timberwolves absences: Terrence Shannon Jr. (Out), Anthony Edwards (Out), Donte DiVincenzo (Out), Joan Beringer (Out). Oklahoma City Thunder absences: Jaylin Williams (Out), Alex Caruso (Out), Ajay Mitchell (Out), Jalen Williams (Out) and 3 more. Source: ESPN injury report.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+          "effect": -0.04,
+          "available": true
+        },
+        {
+          "factor": "weather",
+          "text": "This is an indoor sport, so weather is not applied.",
+          "url": null,
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "form",
+          "text": "Minnesota Timberwolves recent (loaded games): WWLLL Oklahoma City Thunder recent (loaded games): WWLWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+          "effect": 0.0,
+          "available": true
+        },
+        {
+          "factor": "rest",
+          "text": "Minnesota Timberwolves last played 4 days earlier; Oklahoma City Thunder last played 3 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
@@ -1349,15 +1209,15 @@
         },
         {
           "factor": "venue",
-          "text": "Listed venue: Madison Square Garden (New York Knicks at home). Home advantage is already in the market odds, so it is not added again.",
+          "text": "Listed venue: Target Center (Minnesota Timberwolves at home). Home advantage is already in the market odds, so it is not added again.",
           "url": null,
           "effect": 0.0,
           "available": true
         }
       ],
-      "venue": "Madison Square Garden",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "venue": "Target Center",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -1426,8 +1286,8 @@
         }
       ],
       "venue": null,
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": false
     },
     {
@@ -1496,35 +1356,35 @@
         }
       ],
       "venue": null,
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": false
     },
     {
-      "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "id": "a6555e8b7252dfb32f1817fc8c59ad83",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-26T01:00:00Z",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Oklahoma City Thunder",
-      "winner": "Minnesota Timberwolves",
-      "winner_side": "home",
-      "p": 0.5485,
-      "market_p": 0.5845,
+      "commence_time": "2026-12-25T17:00:00Z",
+      "home_team": "New York Knicks",
+      "away_team": "San Antonio Spurs",
+      "winner": "San Antonio Spurs",
+      "winner_side": "away",
+      "p": 0.5488,
+      "market_p": 0.5848,
       "delta": -0.036,
-      "ladbrokes_odds": 1.62,
+      "ladbrokes_odds": 1.64,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Minnesota Timberwolves is 58.5% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.62 on Minnesota Timberwolves. This is the starting figure.",
+          "text": "No-vig market chance for San Antonio Spurs is 58.5% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.64 on San Antonio Spurs. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Minnesota Timberwolves absences: Anthony Edwards (Out), Donte DiVincenzo (Out), Joan Beringer (Out). Oklahoma City Thunder absences: Jaylin Williams (Out), Alex Caruso (Out), Ajay Mitchell (Out), Jalen Williams (Out) and 3 more. Source: ESPN injury report.",
+          "text": "San Antonio Spurs absences: Jayden Quaintance (Out), De'Aaron Fox (Out), Keldon Johnson (Out). New York Knicks absences: Miles McBride (Out), Landry Shamet (Out), Mohamed Diawara (Out), Jordan Clarkson (Out). Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
           "effect": -0.036,
           "available": true
@@ -1538,14 +1398,14 @@
         },
         {
           "factor": "form",
-          "text": "Minnesota Timberwolves recent (loaded games): WWLLL Oklahoma City Thunder recent (loaded games): WWLW Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "text": "San Antonio Spurs recent (loaded games): WWLWW New York Knicks recent (loaded games): LWWLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "rest",
-          "text": "Minnesota Timberwolves last played 4 days earlier; Oklahoma City Thunder last played 5 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "text": "San Antonio Spurs last played 3 days earlier; New York Knicks last played 3 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
@@ -1559,44 +1419,44 @@
         },
         {
           "factor": "venue",
-          "text": "Listed venue: Target Center (Minnesota Timberwolves at home). Home advantage is already in the market odds, so it is not added again.",
+          "text": "Listed venue: Madison Square Garden (New York Knicks at home). Home advantage is already in the market odds, so it is not added again.",
           "url": null,
           "effect": 0.0,
           "available": true
         }
       ],
-      "venue": "Target Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "venue": "Madison Square Garden",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
-      "id": "579feb8412bfc62b1689f8f81b86796d",
+      "id": "85a2379bc49135f2759709e55af0c4c6",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-23T03:40:00Z",
+      "commence_time": "2026-12-26T03:30:00Z",
       "home_team": "Golden State Warriors",
-      "away_team": "Dallas Mavericks",
-      "winner": "Dallas Mavericks",
+      "away_team": "Denver Nuggets",
+      "winner": "Denver Nuggets",
       "winner_side": "away",
-      "p": 0.5342,
-      "market_p": 0.5742,
-      "delta": -0.04,
-      "ladbrokes_odds": 1.65,
+      "p": 0.5147,
+      "market_p": 0.5267,
+      "delta": -0.012,
+      "ladbrokes_odds": 1.82,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Dallas Mavericks is 57.4% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.65 on Dallas Mavericks. This is the starting figure.",
+          "text": "No-vig market chance for Denver Nuggets is 52.7% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.82 on Denver Nuggets. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Dallas Mavericks absences: Tarik Biberovic (Out), Jett Howard (Out), Sergio de Larrea (Out), Kyrie Irving (Out) and 2 more. Golden State Warriors absences: Al Horford (Out), Draymond Green (Out), Stephen Curry (Out), De'Anthony Melton (Out) and 3 more. Source: ESPN injury report.",
+          "text": "Denver Nuggets absences: Trevon Brazile (Out). Golden State Warriors absences: De'Anthony Melton (Out), Draymond Green (Out), Moses Moody (Out), Jimmy Butler III (Out) and 1 more. Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.04,
+          "effect": -0.012,
           "available": true
         },
         {
@@ -1608,14 +1468,14 @@
         },
         {
           "factor": "form",
-          "text": "Dallas Mavericks recent (loaded games): WWLW Golden State Warriors recent (loaded games): WLLLW Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "text": "Denver Nuggets recent (loaded games): WWLLW Golden State Warriors recent (loaded games): LLLWL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "rest",
-          "text": "Dallas Mavericks last played 3 days earlier; Golden State Warriors last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "text": "Denver Nuggets last played 4 days earlier; Golden State Warriors last played 3 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
@@ -1636,35 +1496,35 @@
         }
       ],
       "venue": "Chase Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
-      "id": "338167cb668384462a7a143b13009b8f",
+      "id": "2e586aeb4e336bdecc29a43d15e1d1e4",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-24T00:10:00Z",
-      "home_team": "Orlando Magic",
-      "away_team": "Charlotte Hornets",
-      "winner": "Orlando Magic",
-      "winner_side": "home",
-      "p": 0.531,
-      "market_p": 0.571,
-      "delta": -0.04,
-      "ladbrokes_odds": 1.68,
+      "commence_time": "2026-12-24T01:10:00Z",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Oklahoma City Thunder",
+      "winner": "Oklahoma City Thunder",
+      "winner_side": "away",
+      "p": 0.5104,
+      "market_p": 0.5604,
+      "delta": -0.05,
+      "ladbrokes_odds": 1.72,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Orlando Magic is 57.1% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.68 on Orlando Magic. This is the starting figure.",
+          "text": "No-vig market chance for Oklahoma City Thunder is 56.0% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.72 on Oklahoma City Thunder. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "injuries",
-          "text": "Orlando Magic absences: Paolo Banchero (Out), Franz Wagner (Out), Goga Bitadze (Out), Noah Penda (Out) and 1 more. Charlotte Hornets absences: Moussa Diabate (Out), Kon Knueppel (Out). Source: ESPN injury report.",
+          "text": "Oklahoma City Thunder absences: Jaylin Williams (Out), Alex Caruso (Out), Ajay Mitchell (Out), Jalen Williams (Out) and 3 more. New Orleans Pelicans absences: Zion Williamson (Out), Karlo Matkovic (Out), Bennedict Mathurin (Out). Source: ESPN injury report.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
           "effect": -0.04,
           "available": true
@@ -1678,16 +1538,16 @@
         },
         {
           "factor": "form",
-          "text": "Orlando Magic recent (loaded games): WLWLW Charlotte Hornets recent (loaded games): WWWLW Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
+          "text": "Oklahoma City Thunder recent (loaded games): WWLWL New Orleans Pelicans recent (loaded games): LLLLL Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
           "effect": 0.0,
           "available": true
         },
         {
           "factor": "rest",
-          "text": "Orlando Magic last played 2 days earlier; Charlotte Hornets last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
+          "text": "Oklahoma City Thunder last played 1 day earlier; (Oklahoma City Thunder on a back-to-back); New Orleans Pelicans last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
+          "effect": -0.01,
           "available": true
         },
         {
@@ -1699,15 +1559,15 @@
         },
         {
           "factor": "venue",
-          "text": "Listed venue: Kia Center (Orlando Magic at home). Home advantage is already in the market odds, so it is not added again.",
+          "text": "Listed venue: Smoothie King Center (New Orleans Pelicans at home). Home advantage is already in the market odds, so it is not added again.",
           "url": null,
           "effect": 0.0,
           "available": true
         }
       ],
-      "venue": "Kia Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "venue": "Smoothie King Center",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     },
     {
@@ -1719,15 +1579,15 @@
       "away_team": "Indiana Pacers",
       "winner": "Phoenix Suns",
       "winner_side": "home",
-      "p": 0.5137,
-      "market_p": 0.5537,
+      "p": 0.4867,
+      "market_p": 0.5267,
       "delta": -0.04,
-      "ladbrokes_odds": 1.7,
+      "ladbrokes_odds": 1.8,
       "flagged": false,
       "reasons": [
         {
           "factor": "market",
-          "text": "No-vig market chance for Phoenix Suns is 55.4% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.70 on Phoenix Suns. This is the starting figure.",
+          "text": "No-vig market chance for Phoenix Suns is 52.7% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.80 on Phoenix Suns. This is the starting figure.",
           "url": "https://the-odds-api.com/",
           "effect": 0.0,
           "available": true
@@ -1776,148 +1636,8 @@
         }
       ],
       "venue": "PHX Arena",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
-      "deep": true
-    },
-    {
-      "id": "85a2379bc49135f2759709e55af0c4c6",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-26T03:30:00Z",
-      "home_team": "Golden State Warriors",
-      "away_team": "Denver Nuggets",
-      "winner": "Denver Nuggets",
-      "winner_side": "away",
-      "p": 0.503,
-      "market_p": 0.515,
-      "delta": -0.012,
-      "ladbrokes_odds": 1.85,
-      "flagged": false,
-      "reasons": [
-        {
-          "factor": "market",
-          "text": "No-vig market chance for Denver Nuggets is 51.5% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.85 on Denver Nuggets. This is the starting figure.",
-          "url": "https://the-odds-api.com/",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "injuries",
-          "text": "Denver Nuggets absences: Trevon Brazile (Day-To-Day). Golden State Warriors absences: Al Horford (Out), Draymond Green (Out), Stephen Curry (Out), De'Anthony Melton (Out) and 3 more. Source: ESPN injury report.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.012,
-          "available": true
-        },
-        {
-          "factor": "weather",
-          "text": "This is an indoor sport, so weather is not applied.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "form",
-          "text": "Denver Nuggets recent (loaded games): WWLLW Golden State Warriors recent (loaded games): WLLLW Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "rest",
-          "text": "Denver Nuggets last played 4 days earlier; Golden State Warriors last played 5 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "head_to_head",
-          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": false
-        },
-        {
-          "factor": "venue",
-          "text": "Listed venue: Chase Center (Golden State Warriors at home). Home advantage is already in the market odds, so it is not added again.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        }
-      ],
-      "venue": "Chase Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
-      "deep": true
-    },
-    {
-      "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-23T01:10:00Z",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Detroit Pistons",
-      "winner": "Detroit Pistons",
-      "winner_side": "away",
-      "p": 0.4817,
-      "market_p": 0.5177,
-      "delta": -0.036,
-      "ladbrokes_odds": 1.83,
-      "flagged": false,
-      "reasons": [
-        {
-          "factor": "market",
-          "text": "No-vig market chance for Detroit Pistons is 51.8% (average of 2 books: Ladbrokes and SportsBet). Ladbrokes are paying 1.83 on Detroit Pistons. This is the starting figure.",
-          "url": "https://the-odds-api.com/",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "injuries",
-          "text": "Detroit Pistons absences: Jalen Duren (Out), Cade Cunningham (Out), Taurean Prince (Out). Oklahoma City Thunder absences: Jaylin Williams (Out), Alex Caruso (Out), Ajay Mitchell (Out), Jalen Williams (Out) and 3 more. Source: ESPN injury report.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-          "effect": -0.036,
-          "available": true
-        },
-        {
-          "factor": "weather",
-          "text": "This is an indoor sport, so weather is not applied.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "form",
-          "text": "Detroit Pistons recent (loaded games): LLLWL Oklahoma City Thunder recent (loaded games): WWLW Form is already in the market, so it is not used to raise confidence. Source: ESPN scoreboard.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "rest",
-          "text": "Detroit Pistons last played 2 days earlier; Oklahoma City Thunder last played 2 days earlier. Source: ESPN scoreboard. A back-to-back can slightly lower confidence; it is never used to raise it.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": true
-        },
-        {
-          "factor": "head_to_head",
-          "text": "No recent head-to-head was present in the loaded ESPN window. This factor does not raise confidence.",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
-          "effect": 0.0,
-          "available": false
-        },
-        {
-          "factor": "venue",
-          "text": "Listed venue: Paycom Center (Oklahoma City Thunder at home). Home advantage is already in the market odds, so it is not added again.",
-          "url": null,
-          "effect": 0.0,
-          "available": true
-        }
-      ],
-      "venue": "Paycom Center",
-      "last_researched": "2026-12-23T01:06:55Z",
-      "last_researched_sydney": "23 Dec 2026, 12:06 PM AEDT",
+      "last_researched": "2026-12-24T01:01:23Z",
+      "last_researched_sydney": "24 Dec 2026, 12:01 PM AEDT",
       "deep": true
     }
   ]
