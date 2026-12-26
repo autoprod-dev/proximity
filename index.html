@@ -6,7 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0a0716">
-  <meta name="px-version" content="9.2">
+  <meta name="px-version" content="10.0">
+  <meta name="px-build" content="proximity-v10">
   <meta name="robots" content="noindex, nofollow">
   <meta name="description" content="Proximity shows today's tennis, NBA and UFC/MMA matches, flags research-backed 90%+ picks in gold and suggests a daily If it were me multi. Probability, not certainty. General information only, not betting advice.">
   <title>Proximity</title>
@@ -879,7 +880,7 @@
           <button type="button" class="ghost" id="gateForgot">Forgot PIN?</button>
         </div>
       </form>
-      <p class="gate-note">This is a local sign-in on this device, not an online account. Your name and PIN stay in this browser only.</p>
+      <p class="gate-note">Local device privacy lock only (not server authentication). Your name and PIN stay in this browser.</p>
       <p class="gate-note" id="apCopyright">© 2026 Autoprod. All rights reserved. Not for resale or redistribution.</p>
     </div>
   </div>
@@ -902,7 +903,7 @@
           <h1>Proximity</h1>
         </div>
       </div>
-      <p class="sub">Today's tennis, NBA and UFC/MMA matches (Sydney date) with Ladbrokes prices. Research-backed 90%+ picks glow gold. Probability, not certainty.</p>
+      <p class="sub">Today's tennis, NBA and UFC/MMA matches (Sydney date) with Ladbrokes prices, plus a Board of every sport day by day with research chances. Research-backed 90%+ picks glow gold. Probability, not certainty.</p>
       <div class="hero-stats" id="heroStats"></div>
     </header>
     <div class="notice">
@@ -910,7 +911,7 @@
     </div>
     <div id="todayEdge"></div>
     <div id="listView">
-      <div class="seg" id="mainTabs" role="tablist" aria-label="Picks, live odds, parlay map, edge or wins">
+      <div class="seg" id="mainTabs" role="tablist" aria-label="Picks, board, live odds, parlay map, edge or wins">
         <button type="button" id="tabPicks" aria-pressed="true"><span class="ti" aria-hidden="true">🎯</span><span>Picks</span></button>
         <button type="button" id="tabLive" aria-pressed="false"><span class="ti" aria-hidden="true">⚡</span><span>Live</span></button>
         <button type="button" id="tabParlay" aria-pressed="false"><span class="ti" aria-hidden="true">🔗</span><span>Parlay</span></button>
@@ -964,9 +965,9 @@
     <footer class="legal">
       Probability, not certainty. It can be wrong. General information only, not betting advice. Gamble responsibly. Gambling Help: 1800 858 858. <a href="https://www.gamblinghelponline.org.au/" target="_blank" rel="noopener noreferrer">gamblinghelponline.org.au</a>
       Hand-entered matchups are yours. Sample and demo matches are not shown.
-      Live AU odds (Ladbrokes, with SportsBet as a second book) come from The Odds API through a server-side job that refreshes at 6am and 12pm Sydney. The API key is never stored in this page. Horse and greyhound racing have no live source in that feed. A research pass runs with that refresh, using public sources (Open-Meteo, ESPN, Fantasy Premier League) to adjust the no-vig market chance only when evidence is cited.
+      Live AU odds (Ladbrokes, with SportsBet as a second book) come from The Odds API through a server-side job that refreshes at 6am Sydney (with automatic hourly wakeup catch-up) and 12pm Sydney. The API key is never stored in this page. Horse and greyhound racing have no live source in that feed. A research pass runs with that refresh, using public sources (Open-Meteo, ESPN, Fantasy Premier League) to adjust the no-vig market chance only when evidence is cited.
       The ledger, weekly fun budget, tracked calls and any stakes you enter stay in this browser only.
-      <span class="ver">Proximity v9.2 · Autoprod</span>
+      <span class="ver">Proximity v10.2 · Autoprod</span>
     </footer>
   </div>
   <script>
@@ -2660,6 +2661,8 @@
     if (liveFilter !== "all") rows = rows.filter(function (e) { return (e.sport_title || e.sport_key) === liveFilter; });
     const updated = data.updated ? fmtSydney(data.updated) : "—";
     meta.textContent = "Odds updated " + updated + ". Refreshes at 6am and 12pm Sydney. · " + rows.length + " upcoming · " + liveBookTitle({ key: loadBookie() });
+    const staleLive = pxStaleNotes();
+    if (staleLive.length) meta.textContent += " · OUT OF DATE: " + staleLive.join(" ");
     renderLiveChips("liveChips", upcoming(data), "live");
     if (!rows.length) {
       list.innerHTML = '<div class="empty">No upcoming live matches right now. Odds refresh at 6am and 12pm Sydney.</div>';
@@ -3433,11 +3436,11 @@
   }
   function initEdge() {
     const briefUrl = "./edge-brief.json";
-    const closeUrl = "./closings.json";
-    Promise.all([fetchJson(briefUrl), fetchJson(closeUrl), fetchResearch()]).then(function (pair) {
+    // closings.json (about 450 KB) is only used by the Edge ledger's closing-line figures,
+    // so it is loaded when the Edge tab opens instead of on every visit.
+    Promise.all([fetchJson(briefUrl), fetchResearch()]).then(function (pair) {
       if (pair[0] && pair[0].ok) edgeBrief = pair[0];
-      if (pair[1] && pair[1].ok) closingsCache = pair[1];
-      if (pair[2] && pair[2].ok) researchCache = pair[2];
+      if (pair[1] && pair[1].ok) researchCache = pair[1];
       ensureLive(function () {
         renderTodayEdge();
         if (mainTab === "edge") renderEdgePane();
@@ -3601,8 +3604,20 @@
     }
   });
 
+  let closingsState = "idle";
+  function ensureClosings() {
+    if (closingsState !== "idle") return;
+    closingsState = "loading";
+    fetchJson("./closings.json").then(function (d) {
+      closingsState = "done";
+      if (d && d.ok) closingsCache = d;
+      if (mainTab === "edge") renderEdgePane();
+    });
+  }
+
   function setMainTab(tab) {
     mainTab = tab;
+    if (tab === "edge") ensureClosings();
     $("tabPicks").setAttribute("aria-pressed", tab === "picks" ? "true" : "false");
     $("tabLive").setAttribute("aria-pressed", tab === "live" ? "true" : "false");
     $("tabParlay").setAttribute("aria-pressed", tab === "parlay" ? "true" : "false");
@@ -3749,6 +3764,46 @@
       .sort(function (a, b) { return Date.parse(a.commence_time) - Date.parse(b.commence_time); });
     return later[0] || null;
   }
+  function pxAgeHours(iso) {
+    const t = iso ? Date.parse(iso) : NaN;
+    return isFinite(t) ? (Date.now() - t) / 36e5 : null;
+  }
+  function pxSportLabel(k) {
+    k = String(k || "");
+    if (k === "basketball_nba") return "NBA";
+    if (k === "mma_mixed_martial_arts") return "UFC/MMA";
+    if (k.indexOf("tennis_") === 0) return "Tennis";
+    return k;
+  }
+  function pxAgeText(h) {
+    if (h == null) return "";
+    if (h < 48) return Math.round(h) + " hours ago";
+    return Math.round(h / 24) + " days ago";
+  }
+  /* Stale-data notice. odds.json "updated" is the time of the last refresh run, but a run
+     may refresh only some sports, so sport_updated (added by the odds job) is checked per sport. */
+  function pxStaleNotes() {
+    if (!liveCache || !liveCache.ok) return [];
+    const notes = [];
+    const fileAge = pxAgeHours(liveCache.updated);
+    if (fileAge != null && fileAge >= 26) {
+      notes.push("The odds have not refreshed since " + fmtSydney(liveCache.updated) + " (" + pxAgeText(fileAge) + ").");
+    }
+    const su = liveCache.sport_updated;
+    if (su && typeof su === "object") {
+      Object.keys(su).sort().forEach(function (k) {
+        const h = pxAgeHours(su[k]);
+        if (h != null && h >= 30) notes.push(pxSportLabel(k) + " prices were last refreshed " + fmtSydney(su[k]) + " (" + pxAgeText(h) + ").");
+      });
+    }
+    return notes;
+  }
+  function pxStaleHtml() {
+    const notes = pxStaleNotes();
+    if (!notes.length) return "";
+    return '<p class="stale-note" role="status" style="margin:8px 0;padding:8px 10px;border-radius:10px;border:1px solid rgba(251,191,36,.55);background:rgba(251,191,36,.10);color:#fbbf24;font-size:13px;font-weight:650">Out of date: ' +
+      esc(notes.join(" ")) + " Treat these prices as old.</p>";
+  }
   function renderTodayBoard() {
     let h = "<h2>Today · " + esc(pxTodayLabel()) + "</h2>";
     if (pxPreviewDate()) h += '<p class="hint">Preview of a chosen date (Sydney). Remove ?date= from the address to see today.</p>';
@@ -3758,7 +3813,8 @@
     const gold = evs.filter(function (e) { const r = researchById(e.id); return !!(r && r.flagged && r.p >= 0.9); });
     h += '<p class="honest-note">Tennis (ATP/WTA), NBA and UFC/MMA only, by Sydney date. ' + evs.length + " match" + (evs.length === 1 ? "" : "es") + " still to start · " +
       (gold.length ? gold.length + " research-backed 90%+ pick" + (gold.length === 1 ? "" : "s") + " in gold" : "no 90%+ picks today") +
-      " · " + esc(liveBookTitle({ key: loadBookie() })) + " prices · " + esc(oddsUpdatedStamp() || "") + ".</p>";
+      " · " + esc(liveBookTitle({ key: loadBookie() })) + " prices · " + esc(oddsUpdatedStamp() || "") + ". Today cards show research-adjusted market %; Board &amp; multi slip use research-only % (never from odds).</p>";
+    h += pxStaleHtml();
     PX_SPORT_GROUPS.forEach(function (g) {
       const rows = evs.filter(function (e) { return g.test(String(e.sport_key || "")); });
       const look = sportLook(g.label);
@@ -3852,7 +3908,7 @@
     return h;
   }
   /* ===================== v9 redesign: looks, calls, spotlight, trophies ===================== */
-  const PX_VERSION = "9.2";
+  const PX_VERSION = "10.0";
 
   const RESEARCH_URLS = ["./research.json"];
   const ONLY90_KEY = "proximity-only90-v1";
@@ -4486,5 +4542,329 @@
 
   </script>
 <footer class="ap-copy" style="text-align:center;margin:24px 12px;font-size:11px;opacity:.75;">© 2026 Autoprod. All rights reserved. Not for resale or redistribution.</footer>
+
+<!-- ===================== proximity-v10: Board tab (all sports, research %, day by day) + multi slip ===================== -->
+<style id="px-v10-style">
+  .bd-nav { display:flex; align-items:center; gap:8px; margin:10px 0 6px; }
+  .bd-nav button { flex:0 0 auto; min-width:44px; padding:10px 12px; border-radius:12px; border:1px solid rgba(255,255,255,.14); background:var(--card-2); color:var(--text); font-weight:650; }
+  .bd-nav button:disabled { opacity:.35; }
+  .bd-day { flex:1; text-align:center; }
+  .bd-day b { display:block; font-size:17px; }
+  .bd-day span { font-size:12px; color:var(--muted); }
+  .bd-weeks { display:flex; gap:6px; margin:4px 0 8px; }
+  .bd-weeks button { flex:1; padding:8px 4px; border-radius:10px; border:1px solid rgba(255,255,255,.12); background:transparent; color:var(--muted); font-weight:650; font-size:13px; }
+  .bd-weeks button[aria-pressed="true"] { background:var(--accent); color:#04130c; border-color:var(--accent); }
+  .bd-chips { display:flex; gap:6px; overflow-x:auto; padding:2px 0 8px; }
+  .bd-chips button { flex:0 0 auto; padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.14); background:transparent; color:var(--text); font-size:12px; }
+  .bd-chips button[aria-pressed="true"] { background:var(--accent-2); color:#06101f; border-color:var(--accent-2); }
+  .bd-cat { margin:14px 0 4px; font-size:15px; font-weight:750; color:var(--gold); letter-spacing:.02em; display:flex; justify-content:space-between; }
+  .bd-cat .n { color:var(--muted); font-weight:600; font-size:12px; }
+  .bd-sport { font-size:11px; color:var(--muted); margin:6px 2px 4px; }
+  .bd-m { background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:10px 12px; margin:6px 0; }
+  .bd-m.gold { border-color:#fbbf24; box-shadow:0 0 0 1px rgba(251,191,36,.35), 0 0 18px rgba(251,191,36,.15); }
+  .bd-mh { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); gap:8px; }
+  .bd-side { display:grid; grid-template-columns: 1fr auto 40px; align-items:center; gap:8px; padding:6px 0; border-top:1px solid rgba(255,255,255,.05); }
+  .bd-side:first-of-type { border-top:0; }
+  .bd-nm { font-weight:650; font-size:14px; line-height:1.2; }
+  .bd-nm.gold { color:#fbbf24; }
+  .bd-pr { font-size:11px; color:var(--muted); margin-top:2px; }
+  .bd-pr .not-lad { color:#ff8a8a; }
+  .bd-p { font-size:18px; font-weight:800; text-align:right; min-width:58px; }
+  .bd-p.gold { color:#fbbf24; }
+  .bd-low { font-size:11px; font-weight:700; color:#ffcf8a; border:1px solid rgba(255,207,138,.5); border-radius:6px; padding:2px 6px; white-space:nowrap; }
+  .bd-val { display:inline-block; font-size:10px; font-weight:800; color:#04130c; background:var(--accent); border-radius:5px; padding:1px 5px; margin-left:4px; vertical-align:middle; }
+  .bd-val.strong { background:#fbbf24; color:#1f1300; }
+  .bd-add { width:40px; height:40px; border-radius:12px; border:1px solid var(--accent); background:transparent; color:var(--accent); font-size:22px; font-weight:700; line-height:1; }
+  .bd-add.on { background:var(--accent); color:#04130c; }
+  .bd-why { font-size:11px; color:var(--muted); margin-top:4px; }
+  .bd-why summary { cursor:pointer; }
+  .bd-empty { padding:18px 12px; text-align:center; color:var(--muted); border:1px dashed rgba(255,255,255,.15); border-radius:14px; margin:10px 0; }
+  .bd-meta { font-size:11px; color:var(--muted); margin:2px 0 8px; }
+  .bd-later-h { margin:14px 0 2px; font-weight:750; }
+  .bd-todayadd { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0 2px; }
+  .bd-todayadd button { padding:7px 10px; border-radius:10px; border:1px solid var(--accent); background:transparent; color:var(--accent); font-size:12px; font-weight:650; }
+  .bd-todayadd button.on { background:var(--accent); color:#04130c; }
+  #pxSlipFab { position:fixed; right:14px; bottom:16px; z-index:60; padding:12px 16px; border-radius:999px; border:0; background:var(--accent); color:#04130c; font-weight:800; box-shadow:0 8px 24px rgba(0,0,0,.45); }
+  #pxSlipFab[hidden] { display:none; }
+  #pxSlip { position:fixed; left:0; right:0; bottom:0; z-index:70; max-height:82vh; overflow:auto; background:var(--bg-2); border-top:1px solid rgba(255,255,255,.15); border-radius:18px 18px 0 0; padding:14px 14px 22px; box-shadow:0 -10px 30px rgba(0,0,0,.5); }
+  #pxSlip[hidden] { display:none; }
+  .sl-h { display:flex; justify-content:space-between; align-items:center; }
+  .sl-h h2 { margin:0; font-size:18px; }
+  .sl-x { padding:8px 12px; border-radius:10px; border:1px solid rgba(255,255,255,.15); background:transparent; color:var(--text); }
+  .sl-leg { display:grid; grid-template-columns:1fr auto 36px; gap:8px; align-items:center; padding:8px 0; border-top:1px solid rgba(255,255,255,.07); }
+  .sl-rm { width:36px; height:36px; border-radius:10px; border:1px solid rgba(255,120,120,.5); background:transparent; color:#ff9a9a; font-size:18px; }
+  .sl-sum { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin:10px 0; }
+  .sl-sum > div { background:var(--card); border-radius:12px; padding:8px; }
+  .sl-big { font-size:18px; font-weight:800; }
+  .sl-stake { display:flex; gap:8px; align-items:center; margin:6px 0; font-size:13px; }
+  .sl-stake input { width:90px; padding:8px; border-radius:10px; border:1px solid rgba(255,255,255,.2); background:var(--card); color:var(--text); font-size:15px; }
+  #pxToast { position:fixed; left:50%; bottom:80px; transform:translateX(-50%); z-index:80; background:#2a1d10; color:#ffd9a8; border:1px solid #ffb35c; padding:10px 14px; border-radius:12px; font-size:13px; max-width:86vw; }
+  #pxToast[hidden] { display:none; }
+</style>
+<div id="pxToast" hidden role="status"></div>
+<button type="button" id="pxSlipFab" hidden aria-controls="pxSlip">Multi slip</button>
+<section id="pxSlip" hidden aria-label="My multi slip"></section>
+<script id="px-v10-script">
+(function () {
+  "use strict";
+  var BOARD_URLS = ["./board.json"];
+  var SLIP_KEY = "proximity-slip-v1";
+  var LATER = 21; // day index 21 = everything after the first 3 weeks
+  var board = null, boardErr = null, dayIdx = 0, cat = "All";
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function pct(p, d) { return (p * 100).toFixed(d == null ? 0 : d) + "%"; }
+  function odds(o) { return o == null ? "–" : Number(o).toFixed(2); }
+  function money(n) { return "$" + n.toFixed(2); }
+  function sydDate(d) {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(d);
+    var g = function (t) { return (parts.filter(function (p) { return p.type === t; })[0] || {}).value; };
+    return g("year") + "-" + g("month") + "-" + g("day");
+  }
+  function preview() { try { var v = new URLSearchParams(location.search).get("date"); return v && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : null; } catch (e) { return null; } }
+  function todayKey() { return preview() || sydDate(new Date()); }
+  function addDays(key, n) { var d = new Date(key + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  function dayLabel(key) { var d = new Date(key + "T12:00:00Z"); return d.toLocaleDateString("en-AU", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }); }
+  function sydTime(iso) { try { return new Date(iso).toLocaleString("en-AU", { timeZone: "Australia/Sydney", weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }); } catch (e) { return iso; } }
+  function liveEvents() {
+    if (!board || !board.events) return [];
+    var now = Date.now();
+    return board.events.filter(function (e) { return preview() || new Date(e.start).getTime() > now; });
+  }
+  function byId(id) { return (board && board.events || []).filter(function (e) { return e.id === id; })[0] || null; }
+  function sportInfo(k) { return (board && board.sports || []).filter(function (s) { return s.key === k; })[0] || {}; }
+
+  /* ---------- slip ---------- */
+  function loadSlip() { try { var d = JSON.parse(localStorage.getItem(SLIP_KEY) || "null"); return d && Array.isArray(d.legs) ? d : { legs: [], stake: 10 }; } catch (e) { return { legs: [], stake: 10 }; } }
+  function saveSlip(s) { try { localStorage.setItem(SLIP_KEY, JSON.stringify(s)); } catch (e) {} }
+  var slip = loadSlip();
+  function toast(msg) { var t = $("pxToast"); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(function () { t.hidden = true; }, 2600); }
+  function sideOf(ev, name) { return (ev.sides || []).filter(function (s) { return s.name === name; })[0] || null; }
+  function addLeg(id, name) {
+    var ev = byId(id);
+    if (!ev) { toast("That match is not on the board any more."); return; }
+    var have = slip.legs.filter(function (l) { return l.id === id; })[0];
+    if (have) {
+      if (have.name === name) { removeLeg(id); return; }
+      toast("You already have " + have.name + " from this match. One leg per match: remove it first.");
+      return;
+    }
+    var s = sideOf(ev, name);
+    slip.legs.push({ id: id, name: name, match: ev.home + " v " + ev.away, start: ev.start, sport: ev.title, p: s && s.p != null ? s.p : null,
+      price: s ? s.price : null, book: ev.book || null, low: !!ev.low_data || !s || s.p == null });
+    saveSlip(slip); renderAll(); toast(name + " added to your multi slip");
+  }
+  function removeLeg(id) { slip.legs = slip.legs.filter(function (l) { return l.id !== id; }); saveSlip(slip); renderAll(); }
+  function refreshLegs() {
+    // keep leg chances and prices in step with the latest board.json
+    slip.legs.forEach(function (l) {
+      var ev = byId(l.id); if (!ev) return;
+      var s = sideOf(ev, l.name); if (!s) return;
+      l.p = s.p; l.price = s.price; l.book = ev.book; l.low = !!ev.low_data || s.p == null;
+    });
+  }
+  function combined() {
+    var p = 1, price = 1, lowLeg = false, noPrice = false;
+    slip.legs.forEach(function (l) {
+      if (l.low || l.p == null) lowLeg = true; else p *= l.p;
+      if (l.price == null) noPrice = true; else price *= l.price;
+    });
+    return { p: lowLeg ? null : p, price: noPrice ? null : price, lowLeg: lowLeg, noPrice: noPrice };
+  }
+  function renderSlip() {
+    var fab = $("pxSlipFab"), el = $("pxSlip");
+    var n = slip.legs.length;
+    fab.hidden = n === 0 || !el.hidden;
+    fab.textContent = "Multi slip · " + n + " leg" + (n === 1 ? "" : "s");
+    if (el.hidden) return;
+    var c = combined();
+    var stake = Number(slip.stake) > 0 ? Number(slip.stake) : 10;
+    var h = '<div class="sl-h"><h2>My multi slip</h2><button type="button" class="sl-x" data-sl-close>Close</button></div>';
+    h += '<p class="tiny">Suggestion only · never places bets · uses research-only chances (independent of bookie odds) · one leg per match.</p>';
+    if (!n) h += '<div class="bd-empty">No legs yet. Tap + beside any side on the Board or Today.</div>';
+    slip.legs.forEach(function (l) {
+      var notLad = l.book && l.book !== "Ladbrokes";
+      h += '<div class="sl-leg" data-leg-id="' + esc(l.id) + '" data-leg-p="' + (l.p == null ? "" : l.p) + '" data-leg-price="' + (l.price == null ? "" : l.price) + '">' +
+        '<div><div class="bd-nm">' + esc(l.name) + '</div><div class="bd-pr">' + esc(l.match) + " · " + esc(sydTime(l.start)) + "</div>" +
+        '<div class="bd-pr">' + (l.price == null ? "no price" : (notLad ? '<span class="not-lad">' + esc(l.book) + "</span> " : "Ladbrokes ") + odds(l.price)) + "</div></div>" +
+        '<div class="bd-p">' + (l.low || l.p == null ? '<span class="bd-low">Low data</span>' : pct(l.p, 1)) + "</div>" +
+        '<button type="button" class="sl-rm" data-sl-rm="' + esc(l.id) + '" aria-label="Remove ' + esc(l.name) + '">×</button></div>';
+    });
+    if (n) {
+      h += '<div class="sl-sum"><div><div class="tiny">Research chance</div><div class="sl-big" id="slP" data-combined-p="' + (c.p == null ? "" : c.p.toFixed(8)) + '">' + (c.p == null ? "Unavailable" : pct(c.p, 1)) + "</div></div>" +
+        '<div><div class="tiny">Combined price</div><div class="sl-big" id="slPrice" data-combined-price="' + (c.price == null ? "" : c.price.toFixed(4)) + '">' + (c.price == null ? "–" : odds(c.price)) + "</div></div>" +
+        '<div><div class="tiny">Returns</div><div class="sl-big" id="slRet" data-return="' + (c.price == null ? "" : (stake * c.price).toFixed(2)) + '">' + (c.price == null ? "–" : money(stake * c.price)) + "</div></div></div>";
+      if (c.lowLeg) h += '<p class="tiny">Combined chance is unavailable because at least one leg is Low data (no research number).</p>';
+      h += '<label class="sl-stake">Stake $<input type="number" id="slStake" min="1" step="1" inputmode="decimal" value="' + stake + '"> returns ' + (c.price == null ? "–" : money(stake * c.price)) + " if every leg wins</label>";
+      h += '<p class="tiny">Chance multiplies the research chances (legs treated as independent). Price multiplies the decimal odds from the board (Ladbrokes unless named). Check the live price first.</p>';
+      h += '<button type="button" class="sl-x" data-sl-clear>Clear slip</button>';
+    }
+    h += '<p class="tiny">Probability, not certainty. Gamble responsibly. Gambling Help: 1800 858 858.</p>';
+    el.innerHTML = h;
+  }
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest("[data-add]");
+    if (a) { ev.preventDefault(); addLeg(a.getAttribute("data-add"), a.getAttribute("data-side")); return; }
+    if (ev.target.closest("#pxSlipFab")) { $("pxSlip").hidden = false; renderSlip(); $("pxSlipFab").hidden = true; return; }
+    if (ev.target.closest("[data-sl-close]")) { $("pxSlip").hidden = true; renderSlip(); return; }
+    var rm = ev.target.closest("[data-sl-rm]");
+    if (rm) { removeLeg(rm.getAttribute("data-sl-rm")); return; }
+    if (ev.target.closest("[data-sl-clear]")) { slip.legs = []; saveSlip(slip); renderAll(); return; }
+  });
+  document.addEventListener("change", function (ev) {
+    if (ev.target && ev.target.id === "slStake") { slip.stake = Math.max(1, Number(ev.target.value) || 10); saveSlip(slip); renderSlip(); }
+  });
+  function inSlip(id, name) { return slip.legs.some(function (l) { return l.id === id && l.name === name; }); }
+
+  /* ---------- board ---------- */
+  function dayEvents(idx) {
+    var t0 = todayKey();
+    var evs = liveEvents();
+    if (idx >= LATER) { var cut = addDays(t0, LATER); return evs.filter(function (e) { return e.day >= cut; }); }
+    var key = addDays(t0, idx);
+    return evs.filter(function (e) { return e.day === key; });
+  }
+  function catOrder() { return (board && board.category_order) || []; }
+  function sideHtml(e, s) {
+    var gold = s.gold;
+    var price = s.price == null ? "no price" :
+      (e.book_is_ladbrokes ? "Ladbrokes " : '<span class="not-lad">' + esc(e.book || "Other") + "</span> ") + odds(s.price) +
+      " · implied " + pct(s.implied) + " · no-vig " + pct(s.novig);
+    var valEdge = s.edge_pp != null ? (s.edge_pp >= 0 ? "+" : "") + Math.round(s.edge_pp) + "%" : "";
+    var valCls = "bd-val" + (s.value_tier === "strong" ? " strong" : "");
+    return '<div class="bd-side" data-side-p="' + (s.p == null ? "" : s.p) + '">' +
+      '<div><div class="bd-nm' + (gold ? " gold" : "") + '">' + esc(s.name) + (s.value ? '<span class="' + valCls + '" title="Research is ' + esc(valEdge) + ' above the no-vig market chance (≥8pp threshold; thin-signal models excluded)">VALUE ' + esc(valEdge) + '</span>' : "") + "</div>" +
+      '<div class="bd-pr">' + price + "</div></div>" +
+      '<div class="bd-p' + (gold ? " gold" : "") + '">' + (s.p == null ? "" : pct(s.p)) + "</div>" +
+      '<button type="button" class="bd-add' + (inSlip(e.id, s.name) ? " on" : "") + '" data-add="' + esc(e.id) + '" data-side="' + esc(s.name) + '" aria-label="Add ' + esc(s.name) + ' to multi slip">' + (inSlip(e.id, s.name) ? "✓" : "+") + "</button></div>";
+  }
+  function matchHtml(e, showDate) {
+    var gold = (e.sides || []).some(function (s) { return s.gold; });
+    var h = '<article class="bd-m' + (gold ? " gold" : "") + '" data-ev="' + esc(e.id) + '" data-low="' + (e.low_data ? 1 : 0) + '">';
+    h += '<div class="bd-mh"><span>' + esc(showDate ? sydTime(e.start) : e.time) + " · " + esc(e.title) + "</span>" +
+      (e.low_data ? '<span class="bd-low" title="' + esc(e.method) + '">Low data</span>' : (gold ? '<span class="gold-badge">90%+ pick</span>' : "")) + "</div>";
+    h += (e.sides || []).map(function (s) { return sideHtml(e, s); }).join("");
+    h += '<details class="bd-why"><summary>' + (e.low_data ? "Why no number" : "How this % was built") + "</summary>" + esc(e.method) +
+      (e.notes && e.notes.length ? " · " + esc(e.notes.join(" · ")) : "") + "</details></article>";
+    return h;
+  }
+  function renderBoard() {
+    var pane = $("boardPane"); if (!pane) return;
+    if (boardErr) { pane.innerHTML = '<div class="bd-empty">Board data unavailable right now. Sample or demo matches are never shown.</div>'; return; }
+    if (!board) { pane.innerHTML = '<div class="bd-empty">Loading the board…</div>'; return; }
+    var t0 = todayKey();
+    var evs = dayEvents(dayIdx);
+    var label = dayIdx >= LATER ? "Later" : (dayIdx === 0 ? "Today · " : dayIdx === 1 ? "Tomorrow · " : "") + dayLabel(addDays(t0, dayIdx));
+    var sub = dayIdx >= LATER ? "From " + dayLabel(addDays(t0, LATER)) + " onward" : evs.length + " match" + (evs.length === 1 ? "" : "es") + " (Sydney date)";
+    var h = "<h2 style=\"margin:8px 0 2px\">Board</h2>";
+    h += '<p class="bd-meta">Every sport Ladbrokes prices on our feed. The big % is Proximity\'s research chance (never from odds). The small line is the bookie price, its implied chance and no-vig chance, as a value check. ' +
+      (preview() ? "Preview date " + esc(t0) + ". " : "") + "Board built " + esc(sydTime(board.generated)) + ".</p>";
+    h += '<div class="bd-nav"><button type="button" id="bdPrev" aria-label="Previous day"' + (dayIdx <= 0 ? " disabled" : "") + ">‹</button>" +
+      '<div class="bd-day" id="bdDay" data-day-idx="' + dayIdx + '"><b>' + esc(label) + "</b><span>" + esc(sub) + "</span></div>" +
+      '<button type="button" id="bdNext" aria-label="Next day"' + (dayIdx >= LATER ? " disabled" : "") + ">›</button></div>";
+    var wk = dayIdx < 7 ? 1 : dayIdx < 14 ? 2 : 3;
+    h += '<div class="bd-weeks" role="group" aria-label="Jump to week">' +
+      [[1, 0, "Week 1"], [2, 7, "Week 2"], [3, 14, "Week 3+"]].map(function (w) {
+        return '<button type="button" data-week="' + w[1] + '" aria-pressed="' + (wk === w[0]) + '">' + w[2] + "</button>";
+      }).join("") + "</div>";
+    var cats = catOrder().filter(function (c) { return evs.some(function (e) { return e.category === c; }); });
+    if (cat !== "All" && cats.indexOf(cat) < 0) cat = "All";
+    if (cats.length > 1) h += '<div class="bd-chips">' + ["All"].concat(cats).map(function (c) { return '<button type="button" data-cat="' + esc(c) + '" aria-pressed="' + (cat === c) + '">' + esc(c) + "</button>"; }).join("") + "</div>";
+    if (!evs.length) {
+      h += '<div class="bd-empty">No matches on the feed for this day yet. Weekly sports refresh once a week, so later days fill in as they get closer.</div>';
+    }
+    var later = dayIdx >= LATER;
+    cats.forEach(function (c) {
+      if (cat !== "All" && c !== cat) return;
+      var rows = evs.filter(function (e) { return e.category === c; });
+      var gold = rows.filter(function (e) { return (e.sides || []).some(function (s) { return s.gold; }); }).length;
+      h += '<section class="bd-catsec" data-cat-sec="' + esc(c) + '"><div class="bd-cat"><span>' + esc(c) + '</span><span class="n">' + rows.length + " match" + (rows.length === 1 ? "" : "es") + (gold ? " · " + gold + " gold" : "") + "</span></div>";
+      var sportsSeen = [];
+      rows.forEach(function (e) { if (sportsSeen.indexOf(e.sport) < 0) sportsSeen.push(e.sport); });
+      sportsSeen.forEach(function (k) {
+        var si = sportInfo(k);
+        var srows = rows.filter(function (e) { return e.sport === k; });
+        h += '<div class="bd-sport">' + esc(si.title || k) + " · refreshed " + esc(si.refreshed ? sydTime(si.refreshed) : "time unknown") + (si.refreshed && (Date.now() - Date.parse(si.refreshed)) / 36e5 >= 30 ? ' <b class="bd-stale" style="color:#fbbf24">· out of date</b>' : "") + (si.tier ? " · " + (si.tier === "A" ? "daily" : "weekly") : "") + "</div>";
+        h += srows.map(function (e) { return matchHtml(e, later); }).join("");
+      });
+      h += "</section>";
+    });
+    h += '<p class="tiny">Research chances use free public data (ESPN standings and injuries, Squiggle, ClubElo, ESPN rankings). Sports without reliable data show Low data, never a made-up number. 90%+ research picks glow gold. VALUE = research at least 8 points above the no-vig chance (solid-data models only; thin-signal models excluded; gold badge = 12+ points). Probability, not certainty. Proximity never places bets. Gambling Help: 1800 858 858.</p>';
+    pane.innerHTML = h;
+  }
+  function loadBoard() {
+    var i = 0;
+    (function next() {
+      if (i >= BOARD_URLS.length) { boardErr = "unavailable"; renderAll(); return; }
+      fetch(BOARD_URLS[i++] + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+        .then(function (d) { if (!d || !d.ok || !Array.isArray(d.events)) throw new Error("bad"); board = d; refreshLegs(); saveSlip(slip); renderAll(); })
+        .catch(function () { next(); });
+    })();
+  }
+
+  /* ---------- tab wiring ---------- */
+  var PANES = ["picksPane", "livePane", "parlayPane", "edgePane", "winsPane"];
+  var TABS = ["tabPicks", "tabLive", "tabParlay", "tabEdge", "tabWins"];
+  function showBoard() {
+    PANES.forEach(function (p) { var el = $(p); if (el) el.classList.add("hidden"); });
+    TABS.forEach(function (t) { var el = $(t); if (el) el.setAttribute("aria-pressed", "false"); });
+    $("tabBoard").setAttribute("aria-pressed", "true");
+    $("boardPane").classList.remove("hidden");
+    renderBoard();
+  }
+  function hideBoard() { var bp = $("boardPane"); if (bp) bp.classList.add("hidden"); var tb = $("tabBoard"); if (tb) tb.setAttribute("aria-pressed", "false"); }
+  function decorateToday() {
+    if (!board) return;
+    document.querySelectorAll("#picksPane article.card[data-live-id]").forEach(function (card) {
+      var id = card.getAttribute("data-live-id");
+      var ev = byId(id);
+      var old = card.querySelector(".bd-todayadd");
+      if (!ev) { if (old) old.remove(); return; }
+      var h = (ev.sides || []).map(function (s) {
+        var on = inSlip(id, s.name);
+        return '<button type="button" class="' + (on ? "on" : "") + '" data-add="' + esc(id) + '" data-side="' + esc(s.name) + '">' + (on ? "✓ " : "+ ") + esc(s.name) +
+          (s.p == null ? " · Low data" : " · " + pct(s.p)) + "</button>";
+      }).join("");
+      var html = '<div class="tiny" style="margin-top:6px">Add to my multi (research chance):</div>' + h;
+      if (old) { if (old.getAttribute("data-sig") !== html.length + ":" + slip.legs.length) { old.innerHTML = html; old.setAttribute("data-sig", html.length + ":" + slip.legs.length); } return; }
+      var div = document.createElement("div");
+      div.className = "bd-todayadd"; div.setAttribute("data-sig", html.length + ":" + slip.legs.length); div.innerHTML = html;
+      card.appendChild(div);
+    });
+  }
+  function renderAll() {
+    if ($("boardPane") && !$("boardPane").classList.contains("hidden")) renderBoard();
+    decorateToday();
+    renderSlip();
+  }
+  function init() {
+    var tabs = $("mainTabs"); if (!tabs || $("tabBoard")) return;
+    var b = document.createElement("button");
+    b.type = "button"; b.id = "tabBoard"; b.setAttribute("aria-pressed", "false");
+    b.innerHTML = '<span class="ti" aria-hidden="true">📅</span><span>Board</span>';
+    var picks = $("tabPicks");
+    if (picks && picks.nextSibling) tabs.insertBefore(b, picks.nextSibling); else tabs.appendChild(b);
+    var pane = document.createElement("div");
+    pane.id = "boardPane"; pane.className = "hidden";
+    var wins = $("winsPane"); wins.parentNode.insertBefore(pane, wins.nextSibling);
+    b.addEventListener("click", showBoard);
+    TABS.forEach(function (t) { var el = $(t); if (el) el.addEventListener("click", hideBoard); });
+    pane.addEventListener("click", function (ev) {
+      if (ev.target.closest("#bdPrev")) { dayIdx = Math.max(0, dayIdx - 1); renderBoard(); return; }
+      if (ev.target.closest("#bdNext")) { dayIdx = Math.min(LATER, dayIdx + 1); renderBoard(); return; }
+      var w = ev.target.closest("[data-week]"); if (w) { dayIdx = Number(w.getAttribute("data-week")); renderBoard(); return; }
+      var c = ev.target.closest("[data-cat]"); if (c) { cat = c.getAttribute("data-cat"); renderBoard(); return; }
+    });
+    var mo = new MutationObserver(function () { mo.disconnect(); decorateToday(); mo.observe($("picksPane"), { childList: true, subtree: true }); });
+    mo.observe($("picksPane"), { childList: true, subtree: true });
+    window.__pxBoard = { show: showBoard, slip: function () { return slip; }, board: function () { return board; } };
+    loadBoard();
+    renderSlip();
+  }
+  init();
+  document.addEventListener("DOMContentLoaded", init);
+  window.addEventListener("load", init);
+})();
+</script>
 </body>
 </html>
